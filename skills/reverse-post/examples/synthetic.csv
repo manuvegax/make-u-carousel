@@ -1,0 +1,9 @@
+id,account,format,topic,goal,window,distribution,collaboration,incentive,campaign,pattern,reach,saves,shares
+A,demo,carousel,writing,save,7d,organic,no,no,W1,scene,1000,10,2
+B,demo,carousel,writing,save,7d,organic,no,no,W1,scene,2000,12,6
+C,demo,carousel,writing,save,7d,organic,no,no,W1,scene,1000,3,5
+D,demo,carousel,writing,save,7d,organic,no,no,W1,list,1000,4,9
+E,demo,carousel,writing,save,7d,organic,no,no,W1,list,1000,2,3
+F,demo,carousel,writing,save,7d,organic,no,no,W1,list,2000,10,5
+G,demo,carousel,writing,save,7d,organic,no,no,W1,scene,0,0,0
+H,demo,carousel,writing,save,7d,paid,no,no,W1,list,1200,22,14

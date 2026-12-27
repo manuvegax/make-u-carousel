@@ -1,0 +1,626 @@
+[
+  {
+    "id": "01",
+    "niche": "Diseño",
+    "format": "Prueba visual",
+    "mechanism": "Contraste",
+    "title": "¿Qué pesa más?",
+    "deck": "Dos círculos. Una duda.",
+    "slides": [
+      [
+        "El mismo diámetro.",
+        "El círculo oscuro atrae primero mi mirada. ¿A ti también?"
+      ],
+      [
+        "Cambia solo el fondo.",
+        "Cubre el círculo de la derecha. Después invierte el orden."
+      ],
+      [
+        "Hazlo en gris.",
+        "Comprueba qué parte de tu portada sigue destacando sin color."
+      ],
+      [
+        "Elige el foco.",
+        "Si todo compite, baja el contraste de una sola cosa y vuelve a mirar."
+      ]
+    ]
+  },
+  {
+    "id": "02",
+    "niche": "Cocina",
+    "format": "Procedimiento",
+    "mechanism": "Secuencia",
+    "title": "La última cebolla",
+    "deck": "Un ingrediente, tres cortes.",
+    "slides": [
+      [
+        "En pluma.",
+        "Corta desde la raíz hacia la punta para obtener tiras largas."
+      ],
+      [
+        "En aros.",
+        "Gira la cebolla y corta en sentido transversal."
+      ],
+      [
+        "En dados.",
+        "Cruza los cortes. Decide el tamaño según el bocado que buscas."
+      ],
+      [
+        "¿Qué vas a cocinar?",
+        "Tiras para el salteado, aros para la plancha o dados para la salsa."
+      ]
+    ]
+  },
+  {
+    "id": "03",
+    "niche": "Arquitectura",
+    "format": "Caso",
+    "mechanism": "Sección",
+    "title": "La casa que gira",
+    "deck": "Un patio cambia el plano.",
+    "slides": [
+      [
+        "El encargo.",
+        "Una vivienda imaginaria con una sala que mira a la calle y poca intimidad."
+      ],
+      [
+        "El primer dibujo.",
+        "Una pared cierra la vista. También se lleva la luz que queríamos conservar."
+      ],
+      [
+        "La decisión.",
+        "Giramos la sala hacia un patio interior y abrimos un hueco al cielo."
+      ],
+      [
+        "La prueba.",
+        "Traza dos líneas en tu plano. Una para la mirada y otra para la luz."
+      ]
+    ]
+  },
+  {
+    "id": "04",
+    "niche": "Relaciones",
+    "format": "Relato",
+    "mechanism": "Consecuencia",
+    "title": "La silla vacía",
+    "deck": "Una historia breve.",
+    "slides": [
+      [
+        "Dije que no podía.",
+        "El viernes necesitaba descansar. Dejé el mensaje en el grupo."
+      ],
+      [
+        "Nadie contestó.",
+        "El sábado vi la mesa en una foto. Conté los platos dos veces."
+      ],
+      [
+        "El domingo llamé.",
+        "Mi amiga me preguntó si quería desayunar. Esta vez propuse yo la hora."
+      ],
+      [
+        "Dos cosas a la vez.",
+        "Me hizo bien quedarme en casa. También eché de menos mi silla."
+      ]
+    ]
+  },
+  {
+    "id": "05",
+    "niche": "Finanzas personales",
+    "format": "Comparación",
+    "mechanism": "Unidades",
+    "title": "¿Caro o barato?",
+    "deck": "Cambia la unidad de medida.",
+    "slides": [
+      [
+        "Dos cuadernos.",
+        "El pequeño cuesta 6 por 60 hojas. El grande cuesta 9 por 120."
+      ],
+      [
+        "Divide por hojas.",
+        "El pequeño sale a 0,10 por hoja. El grande a 0,075."
+      ],
+      [
+        "Falta una pregunta.",
+        "¿Vas a utilizar las 120 hojas o solo necesitas 40?"
+      ],
+      [
+        "Elige la unidad.",
+        "Compara coste por uso y desembolso total. Este ejemplo es ficticio."
+      ]
+    ]
+  },
+  {
+    "id": "06",
+    "niche": "Fotografía",
+    "format": "Tutorial",
+    "mechanism": "Encuadre",
+    "title": "Fuera de campo",
+    "deck": "Tres fotos desde un lugar.",
+    "slides": [
+      [
+        "Empieza abierto.",
+        "Fotografía una esquina de tu calle. Deja entrar el contexto."
+      ],
+      [
+        "Acércate.",
+        "Llena el encuadre con una huella de uso, una grieta o una pintura gastada."
+      ],
+      [
+        "Gira un poco.",
+        "Muestra la relación entre ese detalle y la persona que lo dejó allí."
+      ],
+      [
+        "Edita la serie.",
+        "Ordena lugar, huella y gesto. Elimina una foto si repite la anterior."
+      ]
+    ]
+  },
+  {
+    "id": "07",
+    "niche": "Viajes",
+    "format": "Itinerario",
+    "mechanism": "Ruta",
+    "title": "Una tarde a pie",
+    "deck": "Una ruta que cabe en un barrio.",
+    "slides": [
+      [
+        "Elige un extremo.",
+        "Empieza en un mercado abierto. Comprueba horarios y accesos antes de salir."
+      ],
+      [
+        "Sigue una calle.",
+        "Busca un taller, una plaza y una fachada que merezca una pausa."
+      ],
+      [
+        "Reserva una vuelta.",
+        "Deja margen para volver por una calle paralela sin repetir el camino."
+      ],
+      [
+        "Tu mapa de bolsillo.",
+        "Marca inicio, parada, descanso y regreso. Guarda el mapa sin conexión."
+      ]
+    ]
+  },
+  {
+    "id": "08",
+    "niche": "Tecnología",
+    "format": "Demostración",
+    "mechanism": "Entrada y salida",
+    "title": "Menos ruido",
+    "deck": "Cómo ordenar una bandeja.",
+    "slides": [
+      [
+        "Qué se mezcla.",
+        "Facturas, avisos y tareas pendientes parecen igual de urgentes."
+      ],
+      [
+        "Separa una señal.",
+        "Prueba una regla con un solo remitente y una etiqueta de prueba."
+      ],
+      [
+        "Comprueba el efecto.",
+        "Revisa a mano qué entró y qué quedó fuera antes de mover mensajes."
+      ],
+      [
+        "Conserva el control.",
+        "Activa la regla solo si puedes localizar y revertir cada cambio."
+      ]
+    ]
+  },
+  {
+    "id": "09",
+    "niche": "Educación",
+    "format": "Cuestionario",
+    "mechanism": "Predicción",
+    "title": "¿Cuál llega antes?",
+    "deck": "Dos caminos al mismo punto.",
+    "slides": [
+      [
+        "Haz una apuesta.",
+        "Un trayecto mide 6 km y otro 9 km. ¿Basta ese dato para decidir?"
+      ],
+      [
+        "Ahora hay velocidad.",
+        "El corto se recorre a 12 km/h y el largo a 27 km/h, sin paradas."
+      ],
+      [
+        "Compruébalo.",
+        "Distancia entre velocidad. El primero tarda 30 minutos y el segundo 20."
+      ],
+      [
+        "Cambia una condición.",
+        "Añade 15 minutos de espera al segundo viaje. ¿Qué elegirías ahora?"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "niche": "Cultura",
+    "format": "Ensayo",
+    "mechanism": "Detalle",
+    "title": "La vida de un sello",
+    "deck": "Una ficción de archivo.",
+    "slides": [
+      [
+        "El borde roto.",
+        "En una caja de cartas aparece un sello al que le falta una esquina."
+      ],
+      [
+        "La segunda marca.",
+        "Un matasellos cruza la ilustración. La fecha coincide con una despedida."
+      ],
+      [
+        "La vuelta.",
+        "En el reverso hay una dirección tachada. Alguien cambió de idea."
+      ],
+      [
+        "Ficha abierta.",
+        "El objeto da pistas. La razón del viaje queda en manos del lector."
+      ]
+    ]
+  },
+  {
+    "id": "11",
+    "niche": "Moda",
+    "format": "Selección",
+    "mechanism": "Variación",
+    "title": "Una camisa tres ritmos",
+    "deck": "Cambiar una cosa cada vez.",
+    "slides": [
+      [
+        "La silueta.",
+        "Pruébala abierta sobre una base del mismo tono. Observa la línea vertical."
+      ],
+      [
+        "El volumen.",
+        "Cierra la camisa. Recoge una parte del bajo para cambiar la proporción."
+      ],
+      [
+        "El detalle.",
+        "Dobla el puño una vez y repite el color del forro en un accesorio."
+      ],
+      [
+        "Tu prueba.",
+        "Haz tres fotos con la misma cámara y luz. Elige por comodidad y gesto."
+      ]
+    ]
+  },
+  {
+    "id": "12",
+    "niche": "Productividad",
+    "format": "Diagnóstico",
+    "mechanism": "Restricción",
+    "title": "La hora que queda",
+    "deck": "Entre la reunión y el tren.",
+    "slides": [
+      [
+        "Anota el límite.",
+        "Tienes una hora, pero necesitas salir diez minutos antes."
+      ],
+      [
+        "Pon nombre al trabajo.",
+        "Terminar tres páginas y responder un correo requieren ritmos distintos."
+      ],
+      [
+        "Haz una elección.",
+        "Reserva el tramo largo para las páginas y deja el mensaje en borrador."
+      ],
+      [
+        "Mira lo que pasó.",
+        "Al terminar escribe dónde se fue el tiempo. Ajusta el próximo bloque."
+      ]
+    ]
+  },
+  {
+    "id": "13",
+    "niche": "Deporte",
+    "format": "Análisis",
+    "mechanism": "Fases",
+    "title": "Antes del pase",
+    "deck": "Leer una jugada sin balón.",
+    "slides": [
+      [
+        "Congela la imagen.",
+        "Elige un partido que puedas revisar y pausa antes del pase."
+      ],
+      [
+        "Mira a otro jugador.",
+        "Sigue a quien se aleja del balón. Marca el espacio que deja."
+      ],
+      [
+        "Avanza un segundo.",
+        "¿Lo ocupa un compañero, un rival o nadie? Contrasta tu predicción."
+      ],
+      [
+        "Repite la lectura.",
+        "Guarda tres momentos. Anota movimiento, espacio y consecuencia."
+      ]
+    ]
+  },
+  {
+    "id": "14",
+    "niche": "Arte",
+    "format": "Proceso",
+    "mechanism": "Material",
+    "title": "Una sola tinta",
+    "deck": "Un taller de tres pruebas.",
+    "slides": [
+      [
+        "Línea.",
+        "Carga poco el pincel y dibuja el contorno en un solo gesto."
+      ],
+      [
+        "Mancha.",
+        "Usa el lateral del pincel para llenar una zona y deja otra sin tocar."
+      ],
+      [
+        "Reserva.",
+        "Dibuja alrededor de la luz. El papel se convierte en parte de la forma."
+      ],
+      [
+        "Ponlas juntas.",
+        "Compara qué se reconoce desde lejos y qué aparece al acercarte."
+      ]
+    ]
+  },
+  {
+    "id": "15",
+    "niche": "Negocios",
+    "format": "Caso",
+    "mechanism": "Decisión",
+    "title": "El menú más corto",
+    "deck": "Una cafetería imaginaria.",
+    "slides": [
+      [
+        "La cola.",
+        "Tres bebidas parecidas obligan a explicar lo mismo a cada persona."
+      ],
+      [
+        "La hipótesis.",
+        "Agruparlas por sabor podría evitar preguntas sin retirar ninguna opción."
+      ],
+      [
+        "El ensayo.",
+        "Alterna las dos cartas en franjas comparables y anota consultas por pedido."
+      ],
+      [
+        "Antes de decidir.",
+        "Comprueba también errores y ventas. Una cola corta puede ocultar abandonos."
+      ]
+    ]
+  },
+  {
+    "id": "16",
+    "niche": "Naturaleza",
+    "format": "Guía",
+    "mechanism": "Observación",
+    "title": "Después de la lluvia",
+    "deck": "Cuaderno de una acera.",
+    "slides": [
+      [
+        "Elige un punto.",
+        "Marca una baldosa desde una zona de paso segura y vuelve a la misma hora."
+      ],
+      [
+        "Mira los bordes.",
+        "Dibuja hasta dónde llegó el agua y qué hojas quedaron atrapadas."
+      ],
+      [
+        "Repite el dibujo.",
+        "Al día siguiente añade las marcas que siguen allí y deja las demás en gris."
+      ],
+      [
+        "Compara fechas.",
+        "Separa lo que viste de lo que supones sobre el recorrido del agua."
+      ]
+    ]
+  },
+  {
+    "id": "17",
+    "niche": "Belleza",
+    "format": "Comparación",
+    "mechanism": "Iluminación",
+    "title": "¿El mismo color?",
+    "deck": "Un labial bajo dos luces.",
+    "slides": [
+      [
+        "Fija el encuadre.",
+        "Elige un producto y una tarjeta neutra. Conserva distancia y fondo."
+      ],
+      [
+        "Cambia la luz.",
+        "Fotografía ambos junto a una ventana y luego con la lámpara encendida."
+      ],
+      [
+        "Observa la tarjeta.",
+        "Si también cambió, parte de la diferencia está en la escena o en la cámara."
+      ],
+      [
+        "Antes de elegir.",
+        "Pide una referencia en luz parecida a la que usarás. Las pantallas varían."
+      ]
+    ]
+  },
+  {
+    "id": "18",
+    "niche": "Música",
+    "format": "Juego",
+    "mechanism": "Escucha",
+    "title": "Escucha el silencio",
+    "deck": "Un ejercicio de atención.",
+    "slides": [
+      [
+        "Elige una sala.",
+        "Quédate unos segundos en un lugar familiar y cierra los ojos si te resulta cómodo."
+      ],
+      [
+        "Busca lo cercano.",
+        "Nombra el sonido más próximo. Dibuja un punto por cada repetición."
+      ],
+      [
+        "Busca lo lejano.",
+        "Añade una línea cada vez que cambie el sonido más distante."
+      ],
+      [
+        "Lee tu dibujo.",
+        "¿Qué ritmo aparece cuando miras juntos los puntos y las líneas?"
+      ]
+    ]
+  },
+  {
+    "id": "19",
+    "niche": "Inmobiliaria",
+    "format": "Lista",
+    "mechanism": "Recorrido",
+    "title": "Antes de la visita",
+    "deck": "Cuatro cosas que mirar.",
+    "slides": [
+      [
+        "La entrada.",
+        "Recorre el trayecto desde la calle. Observa escalones, puertas y accesos."
+      ],
+      [
+        "La luz.",
+        "Anota la hora y la orientación de las ventanas. Si puedes, vuelve a otra hora."
+      ],
+      [
+        "El sonido.",
+        "Escucha desde la habitación principal con la ventana abierta y cerrada."
+      ],
+      [
+        "La medida.",
+        "Lleva las dimensiones del mueble más grande y comprueba también el paso."
+      ]
+    ]
+  },
+  {
+    "id": "20",
+    "niche": "Escritura",
+    "format": "Edición",
+    "mechanism": "Sustitución",
+    "title": "Borra un adjetivo",
+    "deck": "Haz que se vea la escena.",
+    "slides": [
+      [
+        "La primera frase.",
+        "La habitación estaba desordenada. Sabemos el juicio, pero falta la imagen."
+      ],
+      [
+        "Elige un indicio.",
+        "Había tres tazas frías en el alféizar. Ahora se puede mirar algo."
+      ],
+      [
+        "Cambia el indicio.",
+        "Una maleta abierta sobre la cama cuenta una historia diferente."
+      ],
+      [
+        "Vuelve a tu texto.",
+        "Subraya un adjetivo. Prueba dos objetos y conserva el que cambie la lectura."
+      ]
+    ]
+  },
+  {
+    "id": "21",
+    "niche": "Ciencia",
+    "format": "Experimento",
+    "mechanism": "Control",
+    "title": "¿Dónde cae la sombra?",
+    "deck": "Una prueba de escritorio.",
+    "slides": [
+      [
+        "Prepara la escena.",
+        "Pon un objeto y una lámpara sobre una mesa. Marca las posiciones."
+      ],
+      [
+        "Haz una predicción.",
+        "¿Qué pasará con la sombra si acercas la lámpara sin cambiar su altura?"
+      ],
+      [
+        "Cambia una cosa.",
+        "Mueve la luz horizontalmente. Dibuja los dos contornos sobre el papel."
+      ],
+      [
+        "Vuelve al inicio.",
+        "Comprueba si recuperas el primer contorno. Anota cualquier otra cosa que cambió."
+      ]
+    ]
+  },
+  {
+    "id": "22",
+    "niche": "Artesanía",
+    "format": "Catálogo",
+    "mechanism": "Huella",
+    "title": "La marca del pulgar",
+    "deck": "Pequeñas diferencias en barro.",
+    "slides": [
+      [
+        "La presión.",
+        "Dos piezas del mismo molde pueden conservar gestos distintos en el borde."
+      ],
+      [
+        "El perfil.",
+        "Fotografía ambas de lado y a la misma altura. Busca la variación más pequeña."
+      ],
+      [
+        "La mano.",
+        "Muestra cómo encaja el pulgar en cada curva sin ocultar la diferencia."
+      ],
+      [
+        "La elección.",
+        "Presenta dimensiones y acabados reales antes de abrir pedidos."
+      ]
+    ]
+  },
+  {
+    "id": "23",
+    "niche": "Contenido",
+    "format": "Auditoría",
+    "mechanism": "Prueba ciega",
+    "title": "Tapa el logo",
+    "deck": "¿Se reconoce tu marca?",
+    "slides": [
+      [
+        "Reúne tres piezas.",
+        "Elige un post educativo, uno comercial y una historia de tu marca."
+      ],
+      [
+        "Oculta la firma.",
+        "Deja visibles el texto, los colores y las imágenes. Mezcla con ejemplos autorizados."
+      ],
+      [
+        "Pregunta sin pistas.",
+        "Pide a otra persona que agrupe las piezas y explique qué las une."
+      ],
+      [
+        "Usa la respuesta.",
+        "Si solo menciona un color, prueba una constante en la escritura o la composición."
+      ]
+    ]
+  },
+  {
+    "id": "24",
+    "niche": "Psicología cotidiana",
+    "format": "Escena",
+    "mechanism": "Perspectiva",
+    "title": "Lo que no dije",
+    "deck": "Una conversación imaginaria.",
+    "slides": [
+      [
+        "La pregunta.",
+        "Me preguntaste si estaba bien. Estaba mirando un vaso vacío."
+      ],
+      [
+        "La respuesta.",
+        "Dije que sí para no alargar la cena. Tú empezaste a recoger."
+      ],
+      [
+        "El otro lado.",
+        "Al día siguiente me contaste que habías dejado la tarde libre por si llamaba."
+      ],
+      [
+        "La segunda frase.",
+        "Volví a marcar tu número. Esta vez empecé por lo que me costaba decir."
+      ]
+    ]
+  }
+]

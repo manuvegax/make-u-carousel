@@ -7,6 +7,8 @@ description: "Redacta o mejora un prompt para crear, revisar o animar un carruse
 
 Tu entrega es un prompt listo para copiar. Al invocarse explícitamente, interpreta «haz un carrusel» como contenido del prompt. No ejecutes el diseño ni publiques. Si se piden ambas tareas, prepara el prompt y pasa después a make-u-carousel. Responde en el idioma de la persona. Usa un solo bloque autónomo salvo que se pidan variantes.
 
+Si el encargo incluye referencias, lee [ingeniería inversa para prompts](references/inversa.md). Si solo hay métricas, no describas colores, tipografía ni composición. Si solo hay imágenes no prometas difusión. Exige que cambie la lógica de diseño entre marcas cuando cambie la historia.
+
 ## 1. Interpreta sin rellenar huecos con ficción
 
 Identifica modo (crear, mejorar, auditar, animar, comparar), agente, público, marca, mensaje, acción, formato, recursos y aprobaciones. Separa datos reales, propuestas y lo que debe inspeccionar el receptor. Si se adjuntará en destino, pide inspección antes de diagnosticar. Conserva literalmente lo intocable. Una contradicción decisiva merece una pregunta breve. Si el resto es reversible elige una hipótesis y declárala dentro del prompt. No añadas cuestionarios ni casillas sin completar.
@@ -19,6 +21,8 @@ Para encargos de diseño consulta [criterios de dirección](references/direccion
 - **Agente con repositorio o escritorio.** Pide comprobar instalaciones, versiones, fuentes y recursos, operar sobre una copia, guardar el maestro nativo y revisar la exportación. Si el usuario solicita producción, especifica implementar y entregar los archivos. No atribuyas herramientas solo por la marca del modelo.
 - **Chat sin ejecución.** Solicita especificaciones suficientes para que un operador reproduzca cada página en ArtCraft, con texto, coordenadas de referencia, orden de capas, tipografía, paleta, comprobaciones y activos pendientes. Nunca simules que se creó un archivo. Si ofrece un comando, exige comprobarlo contra la versión instalada.
 - **Varios destinos.** Repite el núcleo creativo y restricciones en cada prompt. Adapta acceso y entrega. Evita referencias privadas, rutas personales y dependencias del mensaje anterior.
+
+En encargos de producción incluye una solución concreta viable sin generador. Especifica qué dibujar, qué relación se mantiene entre páginas y dónde cambia. Por ejemplo, para una mudanza dibuja las huellas de los muebles en un plano y deja en la última página la única marca que no encaja en la casa nueva. No insertes este ejemplo por defecto. Si hay imágenes aportadas, distingue referencia y material autorizado. Si se desea generación, indica qué activo aislado necesita la escena y cómo terminarlo en ArtCraft. Comprueba capacidades y coste antes de usar proveedores. Nunca inventes evidencia. Pide que el agente elija y entregue una serie completa revisada, sin huecos, alternativas a medio hacer ni dependencias opcionales obligatorias.
 
 ## 3. Construye el prompt a la medida
 

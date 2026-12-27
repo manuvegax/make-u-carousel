@@ -1,11 +1,65 @@
 # Make U Carousel
 
-Dos skills en español para pasar de una idea a una publicación editable en ArtCraft. Una escribe el encargo y la otra lo ejecuta. Sin maquetación web. No publican en redes.
+Tres skills en español para analizar referencias, escribir el encargo y producir una publicación editable en ArtCraft. Sin maquetación web. No publican en redes.
 
 | Skill | Cuándo usarla |
 |---|---|
 | [Carousel Prompt](skills/carousel-prompt/SKILL.md) | Preparar un prompt autónomo para otro agente, adaptar instrucciones o corregir un encargo fallido |
 | [Make U Carousel](skills/make-u-carousel/SKILL.md) | Diseñar, mejorar, comparar o revisar un carrusel, un post único o páginas animadas |
+| [Reverse Post](skills/reverse-post/SKILL.md) | Desarmar un post, imagen o carrusel página a página y trasladar el mecanismo a otra marca |
+
+## Galería de estudios originales
+
+[Descargar los 29 documentos de VectorCraft y sus PNG](https://github.com/manuvegax/make-u-carousel/releases/download/v2.0.0/Estudios-ArtCraft.zip) · [Catálogo de 24 ideas](skills/make-u-carousel/gallery/catalog.json) · [Cómo pasar de una referencia a otra marca](skills/make-u-carousel/references/transferencia.md)
+
+**Ventanas** · Un intercambio de luz entre dos casas. Cuando alguien se muda, el encuadre cambia. Toda la escena se construye con geometría editable.
+
+![Dos ventanas se encienden por turnos y la última llega por mensaje](studio/previews/ventanas.jpg)
+
+**Palabras** · La edición de una frase se convierte en la ilustración. Tres objetos abren dos historias posibles.
+
+![Lección de escritura mediante un tachado, tres elementos y una pregunta](studio/previews/palabras.jpg)
+
+**Trayectos** · Una variable cambia la decisión. Las unidades y el tiempo de espera se muestran en la comparación.
+
+![Rutas A y B comparadas por distancia, velocidad y espera](studio/previews/trayectos.jpg)
+
+**Higo** · Del color de una fruta a la proporción en que aparece en una habitación.
+
+![Higos y plato, paleta, manta y butaca](studio/previews/higo.jpg)
+
+**Bosque** · Una secuencia de escalas sigue la semilla en lugar de enumerar etapas.
+
+![Piña, semilla alada, raíz y brote con textura de grabado](studio/previews/bosque.jpg)
+
+**Cena** · Una ausencia se cuenta dos veces. Primero con un plato y después con una silla.
+
+![Dos escenas por página dan paso a un mensaje y una silla disponible](studio/previews/cena.jpg)
+
+**Mesa** · El tiempo se acorta y desaparecen los objetos que compiten por la atención.
+
+![De un escritorio lleno a una acción que se puede retomar](studio/previews/mesa.jpg)
+
+### Cómo reproducirlos
+
+Con el repositorio completo, Python 3.10+, la CLI de VectorCraft y fuentes Arial, Arial Black, Georgia y Courier New disponibles, ejecuta desde la raíz en una carpeta de salida nueva. Se probó en Windows con VectorCraft 0.24.1. Si la CLI está en otra ubicación usa la opción --cli con su ruta.
+
+```sh
+python studio/design.py ventanas --out work/ilustracion
+python studio/design.py all --out work/estudios
+python skills/make-u-carousel/scripts/gallery.py arquitectura --full
+python skills/reverse-post/scripts/compare.py skills/reverse-post/examples/synthetic.csv --metric saves
+```
+
+Ventanas, Palabras y Trayectos funcionan incluso sin la carpeta de imágenes. Las otras cuatro series integran recursos raster generados para estos estudios, incluidos en studio/assets. El texto y las formas nativas son editables. Las fotos e ilustraciones raster no están vectorizadas. La reconstrucción no utiliza servicios de generación. Los ejemplos son experimentos editoriales, sin resultados de campaña atribuidos.
+
+Para un encargo nuevo lee [dirección con recursos reales](skills/make-u-carousel/references/recursos.md). Elige una forma de explicar la idea que sea posible en tu entorno. Las referencias de Pinterest y los generadores son opcionales. Si una foto acredita un hecho, pide la original cuando sea indispensable.
+
+### Estudiar un post
+
+> $reverse-post Analiza las páginas adjuntas. Identifica en cuál cambia lo que espero del final. Usa esa operación para enseñar restauración de muebles con un corte vectorial y entrega el carrusel en ArtCraft.
+
+Usa archivos propios o el [conector opcional de Top Carousels](https://topcarousels.com/connect-to-ai) siguiendo sus [condiciones](https://topcarousels.com/terms). Consulta el [procedimiento de inspección](skills/reverse-post/references/mcp.md). La galería no redistribuye las publicaciones estudiadas. El [indicador relativo](https://topcarousels.com/blog/what-is-an-outlier-carousel) no mide retención por página. Para comparar guiones lee [medición](skills/reverse-post/references/medicion.md). El CSV de ejemplo es sintético.
 
 ## Ejemplos
 
