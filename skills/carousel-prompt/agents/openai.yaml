@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carousel Prompt"
+  short_description: "Prompts de dirección de arte para carruseles y posts"
+  default_prompt: "Usa $carousel-prompt para convertir mi idea en un prompt de producción nativa en ArtCraft."

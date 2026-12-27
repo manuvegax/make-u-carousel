@@ -1,0 +1,1 @@
+[{"cmd":"draw.ellipse","params":{"x":190,"y":325,"w":700,"h":700,"fill":"#E74219"}},{"cmd":"timeline.insert_frame","params":{"count":29}},{"cmd":"timeline.insert_keyframe","params":{"frame":15}},{"cmd":"timeline.goto","params":{"frame":15}},{"cmd":"draw.ellipse","params":{"x":390,"y":525,"w":300,"h":300,"fill":"#171716"}}]

@@ -1,0 +1,18 @@
+[
+  {"command":"layer.new","params":{"name":"01 Papel"}},
+  {"command":"shape.rectangle","params":{"x":0,"y":0,"width":1080,"height":1350}},
+  {"command":"paint.setFill","params":{"color":"#F4EFDF"}},
+  {"command":"paint.setStroke","params":{"none":true}},
+  {"command":"select.none","params":{}},
+  {"command":"layer.new","params":{"name":"02 Punto de atención"}},
+  {"command":"shape.ellipse","params":{"x":576,"y":790,"width":410,"height":410}},
+  {"command":"paint.setFill","params":{"color":"#E74219"}},
+  {"command":"paint.setStroke","params":{"none":true}},
+  {"command":"select.none","params":{}},
+  {"command":"layer.new","params":{"name":"03 Texto editable"}},
+  {"command":"text.create","params":{"text":"COMPOSICIÓN     /     01","x":90,"y":118,"font":"Arial","style":"Bold","size":32,"color":"#171716"}},
+  {"command":"text.create","params":{"text":"¿Qué ves","x":78,"y":335,"font":"Arial","style":"Bold","size":183,"color":"#171716"}},
+  {"command":"text.create","params":{"text":"primero?","x":78,"y":523,"font":"Arial","style":"Bold","size":183,"color":"#171716"}},
+  {"command":"text.create","params":{"text":"El tamaño también","x":90,"y":1080,"font":"Arial","size":44,"color":"#171716"}},
+  {"command":"text.create","params":{"text":"dirige la mirada.","x":90,"y":1136,"font":"Arial","size":44,"color":"#171716"}}
+]
