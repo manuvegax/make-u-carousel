@@ -18,6 +18,8 @@ Al adaptar, separa el efecto visual de su medio. Describe qué información desa
 
 ## 2. Dos lecturas independientes
 
+Para examinar el primer deslizamiento, el subtexto, los planos o la técnica visual usa [profundidad y demostración](references/profundidad.md). Distingue qué revela la segunda lámina por sí sola, qué corrige de la primera y qué parte pertenece a la reputación o evidencia del original. Si no se vio la segunda, no la reconstruyas como observación. En un post único sigue los dos primeros focos.
+
 Primero oculta el texto mentalmente. ¿Qué demuestra o cambia la imagen por sí sola? Después lee la copia sin la imagen. ¿Qué acción, tensión o evidencia se pierde? Clasifica la relación: repetición, complemento, contradicción, prueba o cambio de significado. Sigue [anatomía y contraensayos](references/anatomia.md). Para archivos propios puedes obtener tamaño, color y cambios con [el auxiliar visual](scripts/inspect_pages.py). Sus medidas son indicios.
 
 Registra por página o tramo homogéneo la función, palabras de énfasis, punto de entrada, evidencia, región dominante, continuidad y motivo para avanzar. Marca páginas excepcionales por separado. Señala el primer cambio de regla, el pago de la promesa y qué sucede después. Un CTA puede ser independiente del desenlace.

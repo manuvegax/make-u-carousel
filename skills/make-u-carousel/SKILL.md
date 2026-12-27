@@ -17,18 +17,35 @@ Antes de escoger técnica lee [dirección con recursos reales](references/recurs
 
 ## Dirección desde la evidencia
 
-Para una referencia concreta lee la skill hermana reverse-post si está disponible y examina las láminas completas antes de decidir el diseño. Usa [transferencia entre nichos](references/transferencia.md) para elegir el mecanismo que explica el tema. Para explorar ideas usa python scripts/gallery.py "tema" --full. El [catálogo](gallery/catalog.json) aporta borradores, no plantillas. La galería del repositorio incluye estudios editables en studio/design.py. No los renderices automáticamente para un encargo nuevo.
+Para una referencia concreta lee la skill hermana reverse-post si está disponible y examina las láminas completas antes de decidir el diseño. Usa [transferencia entre nichos](references/transferencia.md) para elegir el mecanismo que explica el tema. Para explorar ideas usa python scripts/gallery.py "tema" --full. El [catálogo](gallery/catalog.json) aporta borradores, no plantillas. El repositorio completo incluye estudios reproducibles en studio/atlas, studio/editorial.py y studio/design.py. No los renderices automáticamente para un encargo nuevo.
 
 Antes de extender la portada compara en conjunto portada, primera prueba, cambio de ritmo y desenlace. Si solo cambian palabras, colores o símbolos entre proyectos, replantea la relación entre contenido y soporte. No insertes un titular, un icono y una bajada siempre en las mismas posiciones. Si la repetición permite comparar y la información avanza, consérvala. En rediseños protege también lo que el original resolvía mejor.
 
 En creación y rediseño aplica el [taller de edición y dirección de arte](references/criterio.md). Si el usuario indica que el resultado es genérico, conserva una copia, localiza el fallo en una página concreta y prueba una solución que cambie la manera de descubrir la idea. Revisa el conjunto real y el cierre antes de presentar. Para originales de VectorCraft usa scripts/proof.py cuando ayude comparar las imágenes sin texto. No fuerces este ejercicio en cambios mecánicos.
+
+## Elección creativa y segunda página
+
+En creación o rediseño de series lee [guion y segunda página](references/segunda.md). Busca primero la mejor prueba que puedas adelantar. La lámina 2 debe superar la promesa de la 1 en utilidad, precisión o intensidad emocional y poder explicar su aportación aislada. Conserva una portada fuerte. Comprueba lo que debe resolver la tercera y cómo cambia el comienzo tras el cierre. En un post único traslada la prueba al segundo foco.
+
+Cuando pidan más profundidad revisa dos planos. En escritura identifica el hecho, la decisión y la consecuencia que falta. En composición decide qué pasa por delante, qué se lee a través y qué zonas deben quedar siempre libres. Preserva signos, cifras, glifos distintivos y texto aprobado.
+
+Selecciona solo las guías pertinentes. Usa el [atlas visual de seis ensayos](references/atlas.md) para estudiar decisiones, sin heredar su apariencia ni número de páginas.
+
+| Necesidad | Guía |
+|---|---|
+| Elegir una prueba propia de la audiencia o cambiar de industria | [Dirección por sector](references/sector.md) |
+| Construir glifos, ligaduras, cruces y volumen | [Rotulación y profundidad](references/rotulacion.md) |
+| Dibujar personajes, manos, objetos, escenarios o perspectiva | [Ilustración y continuidad](references/ilustracion.md) |
+| Recortar, montar, iluminar o integrar archivos | [Fotomontaje](references/montaje.md) |
+| Trama, grabado, sobreimpresión, metal, nácar o papel | [Acabados](references/acabados.md) |
+| Sospecha de texto tapado o desaparecido en una exportación | [Control de visibilidad por objeto](references/visibilidad.md) |
 
 ## Flujo adaptativo
 
 1. **Sitúa el encargo.** Identifica audiencia, situación de consumo, idea que debe quedar, acción buscada, destino y límites. Reúne los originales, permisos, fuentes y texto intocable. Si hay una contradicción irreversible pregunta una sola vez. Para decisiones reversibles adopta una hipótesis visible y continúa. Si faltan medidas, 1080 × 1350 RGB es un punto de partida editorial, sujeto a la ruta de publicación.
 2. **Elige qué mejorar.** En una revisión inspecciona el original antes de decidir. Identifica la primera pérdida de comprensión y su causa. Edita una copia versionada, limita el cambio a lo pedido y compara con el control. Si solo cambia el cuerpo de la página 4, conserva las otras y revisa los dos enlaces adyacentes.
 3. **Escribe y ordena.** Aplica [narrativa, difusión y medición](references/editorial.md). Asigna a cada página pregunta, texto exacto, evidencia, función visual y enlace. En una pieza larga comprueba el arco en miniatura. Suprime páginas sin función. Un post resuelve el mensaje por sí solo.
-4. **Dirige.** Consulta [tipografía](references/tipo.md) y [composición](references/composicion.md). Si el brief es abierto, compara dos enfoques realmente distintos con el mismo contenido. Decide cuál representa mejor la idea y prueba la portada y el interior más difícil. Si ya hay un sistema aprobado, resuelve el riesgo dentro de él. Evita presentar un menú de opciones cuando se ha delegado el criterio.
+4. **Dirige.** Consulta [tipografía](references/tipo.md) y [composición](references/composicion.md). Si el brief es abierto, compara dos enfoques realmente distintos con el mismo contenido. Decide cuál representa mejor la idea y prueba la portada, la segunda y el interior más difícil si lo hay. Si ya hay un sistema aprobado, resuelve el riesgo dentro de él. Evita presentar un menú de opciones cuando se ha delegado el criterio.
 5. **Construye.** Abre [producción nativa](references/artcraft.md) antes de operar y [capas e ilustración](references/capas.md) cuando haya elementos superpuestos. Mantén fuentes editables y vínculos recuperables. Para material animado sigue además [movimiento](references/movimiento.md). En entornos con Motionsmith y reglas de video obligatorias aplícalas desde el comienzo del trabajo audiovisual, conservando ArtCraft como motor elegido.
 6. **Comprueba y corrige.** Sigue [control de calidad](references/revision.md). Examina exportaciones reales, corrige el origen, vuelve a exportar y verifica las zonas afectadas. Distingue hallazgos de hipótesis. Si la corrección falla dos veces identifica el supuesto equivocado y cambia de composición o técnica.
 7. **Entrega.** Carpetas por versión con fuentes nativas, imágenes o clips numerados en orden y vista general cuando aporte. Incluye texto alternativo y pie si forman parte del encargo. Resume decisión, pruebas, limitaciones y sustituciones reales. No publiques en redes, compres recursos, generes voces ni contrates servicios sin autorización específica y conocimiento del coste.

@@ -8,6 +8,46 @@ Tres skills en español para analizar referencias, escribir el encargo y produci
 | [Make U Carousel](skills/make-u-carousel/SKILL.md) | Diseñar, mejorar, comparar o revisar un carrusel, un post único o páginas animadas |
 | [Reverse Post](skills/reverse-post/SKILL.md) | Desarmar un post, imagen o carrusel página a página y trasladar el mecanismo a otra marca |
 
+## Atlas 2.2 · Seis formas de resolver la segunda página
+
+[Descargar 26 maestros de VectorCraft, 26 PNG y textos alternativos](https://github.com/manuvegax/make-u-carousel/releases/download/v2.2.0/Atlas-ArtCraft-2.2.zip) · [Leer las decisiones de diseño](skills/make-u-carousel/references/atlas.md) · [Reproducir los estudios](studio/atlas/LECTURA.md)
+
+La primera lámina abre una pregunta. La segunda permite reconocer una causa, probar una frase, medir una colisión o ver dos usos de un producto. Las seis tiras viajan con la skill. Cinco series se construyen con geometría y texto. Álbum incorpora dos imágenes sintéticas del repositorio. Las escenas de deporte y familia son ficticias. Las piezas de producto e interiorismo son conceptos. No son resultados de campañas.
+
+### Teatro · lo que cambia una coma
+
+![Rótulo, contraste entre dos pronunciaciones, dirección de escena y ejercicio](skills/make-u-carousel/gallery/atlas/teatro.jpg)
+
+### Ciclismo · el compañero que no aparece en la clasificación como ganador
+
+![El dorsal 41 gana con la rueda del 12](skills/make-u-carousel/gallery/atlas/ciclismo.jpg)
+
+### Álbum · la persona detrás de la cámara
+
+![Una silla vacía, el reflejo en el objetivo, un temporizador y la foto compartida](skills/make-u-carousel/gallery/atlas/album.jpg)
+
+### Cocina · cuando dos aperturas se solapan
+
+![La planta revela el problema imposible de ver con los cajones cerrados](skills/make-u-carousel/gallery/atlas/cocina.jpg)
+
+### Luna · de la estampa al modelo físico
+
+![Día y noche en la Luna, experimento y distinción de un eclipse](skills/make-u-carousel/gallery/atlas/luna.jpg)
+
+### Orbe · cuánto cuenta el detalle de una joya
+
+![Aro entrelazado con letras, prueba de dos usos, detalle del colgante y perfil](skills/make-u-carousel/gallery/atlas/orbe.jpg)
+
+### Cómo usar las guías
+
+- Si el contenido se agota tras la portada empieza por [la segunda lámina](skills/make-u-carousel/references/segunda.md). Al solicitar un prompt autónomo usa [Carousel Prompt](skills/carousel-prompt/references/segunda.md) y para el análisis de una referencia consulta [Reverse Post](skills/reverse-post/references/profundidad.md).
+- Para dirigir una pieza nueva elige [la evidencia propia del sector](skills/make-u-carousel/references/sector.md). Selecciona las técnicas que necesite el encargo entre [lettering y profundidad](skills/make-u-carousel/references/rotulacion.md), [ilustración vectorial](skills/make-u-carousel/references/ilustracion.md), [fotomontaje](skills/make-u-carousel/references/montaje.md) y [acabados](skills/make-u-carousel/references/acabados.md).
+- Si trabajas con máscaras y texto nativo comprueba [qué desaparece en el render](skills/make-u-carousel/references/visibilidad.md). La prueba detecta objetos sin contribución visible. No sustituye la lectura en pequeño ni la revisión de glifos parcialmente cubiertos.
+
+> $make-u-carousel Diseña una serie para una editorial sobre la diferencia entre papel estucado y sin estucar. Usa mis muestras autorizadas. Quiero que en la segunda lámina pueda comparar el mismo fragmento impreso en ambos soportes. Conserva la voz de la marca y entrega archivos editables.
+
+> $reverse-post Mira este post que me gusta. Dime qué entiendo en la segunda página que no sabía en la primera, cómo está construido el cruce de letras y fondo y qué cambiarías para mi producto.
+
 ## Taller 2.1 · Dos rediseños
 
 [Descarga los ocho originales de VectorCraft con sus exportaciones](https://github.com/manuvegax/make-u-carousel/releases/download/v2.1.0/Taller-2.1.zip). Las dos series se producen con trazados, formas y texto nativo. No requieren fotos ni generadores.

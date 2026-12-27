@@ -15,6 +15,8 @@ Identifica modo (crear, mejorar, auditar, animar, comparar), agente, público, m
 
 Para encargos de diseño consulta [criterios de dirección](references/direccion.md). Si tienes Make U Carousel disponible, consulta además las secciones pertinentes de sus guías de tipo, composición, capas, movimiento o difusión. Redacta instrucciones comprensibles por sí mismas aunque el receptor no tenga ninguna skill instalada. Para una corrección revisa los [ejemplos y pruebas](references/pruebas.md).
 
+En series nuevas, rediseños o peticiones de profundidad aplica [apertura y prueba](references/segunda.md). Incluye dentro del prompt qué se verá en la segunda lámina que cambia o supera la primera y qué abre hacia la tercera si existe. Indica una comprobación sin la portada y otra de las letras frente a las capas. Traduce las disciplinas solicitadas a operaciones concretas, sin cargar el encargo con efectos ajenos al tema. En un post único resuelve la segunda lectura dentro de la composición.
+
 ## 2. Adapta la ejecución
 
 - **Mismo entorno con Make U Carousel.** Pide usar $make-u-carousel, leer la marca y trabajar con la CLI o sesión nativa correspondiente. Nombra el archivo y página si se conocen. Conserva las reglas locales de video si se pide animación.

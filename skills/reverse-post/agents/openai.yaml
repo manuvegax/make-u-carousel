@@ -1,4 +1,4 @@
 interface:
   display_name: "Reverse Post"
   short_description: "Analiza posts, diseño, guiones y señales de rendimiento"
-  default_prompt: "Usa $reverse-post para analizar esta referencia y traducirla a un diseño y un guion originales."
+  default_prompt: "Usa $reverse-post para analizar el guion, las capas y el primer cambio de lectura de esta referencia. Adapta el mecanismo a mi marca."
