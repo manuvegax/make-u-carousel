@@ -22,6 +22,8 @@ Primero oculta el texto mentalmente. ¿Qué demuestra o cambia la imagen por sí
 
 Registra por página o tramo homogéneo la función, palabras de énfasis, punto de entrada, evidencia, región dominante, continuidad y motivo para avanzar. Marca páginas excepcionales por separado. Señala el primer cambio de regla, el pago de la promesa y qué sucede después. Un CTA puede ser independiente del desenlace.
 
+Para adaptar una referencia o diagnosticar por qué una versión parece genérica aplica [la contraprueba](references/contraprueba.md). Contrasta texto, puesta en escena y resultado juntos. Entrega a la siguiente skill el momento decisivo y una señal visible para verificar la adaptación.
+
 ## 3. De la observación al criterio
 
 Distingue cuatro categorías: lo que viste, lo que mediste, lo que supones y lo que probarías. Propón una causa rival plausible. No declares que el guion causó la distribución. Para evaluar rendimiento sigue [medición](references/medicion.md). Una publicación exitosa no basta para etiquetar un patrón como validado.

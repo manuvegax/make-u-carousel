@@ -21,6 +21,8 @@ Para una referencia concreta lee la skill hermana reverse-post si está disponib
 
 Antes de extender la portada compara en conjunto portada, primera prueba, cambio de ritmo y desenlace. Si solo cambian palabras, colores o símbolos entre proyectos, replantea la relación entre contenido y soporte. No insertes un titular, un icono y una bajada siempre en las mismas posiciones. Si la repetición permite comparar y la información avanza, consérvala. En rediseños protege también lo que el original resolvía mejor.
 
+En creación y rediseño aplica el [taller de edición y dirección de arte](references/criterio.md). Si el usuario indica que el resultado es genérico, conserva una copia, localiza el fallo en una página concreta y prueba una solución que cambie la manera de descubrir la idea. Revisa el conjunto real y el cierre antes de presentar. Para originales de VectorCraft usa scripts/proof.py cuando ayude comparar las imágenes sin texto. No fuerces este ejercicio en cambios mecánicos.
+
 ## Flujo adaptativo
 
 1. **Sitúa el encargo.** Identifica audiencia, situación de consumo, idea que debe quedar, acción buscada, destino y límites. Reúne los originales, permisos, fuentes y texto intocable. Si hay una contradicción irreversible pregunta una sola vez. Para decisiones reversibles adopta una hipótesis visible y continúa. Si faltan medidas, 1080 × 1350 RGB es un punto de partida editorial, sujeto a la ruta de publicación.

@@ -24,6 +24,8 @@ Para encargos de diseño consulta [criterios de dirección](references/direccion
 
 En encargos de producción incluye una solución concreta viable sin generador. Especifica qué dibujar, qué relación se mantiene entre páginas y dónde cambia. Por ejemplo, para una mudanza dibuja las huellas de los muebles en un plano y deja en la última página la única marca que no encaja en la casa nueva. No insertes este ejemplo por defecto. Si hay imágenes aportadas, distingue referencia y material autorizado. Si se desea generación, indica qué activo aislado necesita la escena y cómo terminarlo en ArtCraft. Comprueba capacidades y coste antes de usar proveedores. Nunca inventes evidencia. Pide que el agente elija y entregue una serie completa revisada, sin huecos, alternativas a medio hacer ni dependencias opcionales obligatorias.
 
+Para un brief abierto o un resultado genérico consulta [encargos ejecutables](references/encargo.md). Incluye dentro del prompt una decisión específica que se pueda comprobar en el archivo, qué debe conservarse y cuándo descartar la nueva solución. En una secuencia cuenta qué cambia entre principio y cierre. Para un solo post indica dónde se descubre la segunda lectura. No conviertas cada encargo en un relato ilustrado.
+
 ## 3. Construye el prompt a la medida
 
 Orden útil para un trabajo largo: resultado y audiencia, activos y restricciones, mapa narrativo, dirección visual y tipográfica, producción nativa, prueba decisiva y entrega. En una corrección puntual usa solo el cambio, el límite y la verificación. Delimita textos aportados y referencias como material de consulta. Usa ejemplos propios solo para aclarar ambigüedades.

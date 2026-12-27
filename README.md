@@ -8,7 +8,30 @@ Tres skills en español para analizar referencias, escribir el encargo y produci
 | [Make U Carousel](skills/make-u-carousel/SKILL.md) | Diseñar, mejorar, comparar o revisar un carrusel, un post único o páginas animadas |
 | [Reverse Post](skills/reverse-post/SKILL.md) | Desarmar un post, imagen o carrusel página a página y trasladar el mecanismo a otra marca |
 
-## Galería de estudios originales
+## Taller 2.1 · Dos rediseños
+
+[Descarga los ocho originales de VectorCraft con sus exportaciones](https://github.com/manuvegax/make-u-carousel/releases/download/v2.1.0/Taller-2.1.zip). Las dos series se producen con trazados, formas y texto nativo. No requieren fotos ni generadores.
+
+**Andén** · En la primera [versión de productividad](studio/previews/mesa.jpg) seis objetos rodeaban la pregunta. Ahora el plazo marca la estructura. Un panel da la hora, el billete sirve de borrador y el último vagón se lleva al pasajero.
+
+![El tiempo disponible pasa de diecisiete a ocho minutos y la última pregunta se guarda para mañana](studio/previews/anden.jpg)
+
+**Habitación 306** · La primera [lección de escritura](studio/previews/palabras.jpg) empezaba dando la instrucción. Aquí la palabra se descubre en una escena. La puerta se mantiene cerrada para que el lector entienda qué la vuelve inquietante.
+
+![Un ojo, una puerta de hotel y la corrección de un adjetivo preceden a la sombra bajo la puerta](studio/previews/hotel.jpg)
+
+### Reproducir y revisar
+
+Se probaron con VectorCraft 0.24.1 en Windows, Python 3.13, Pillow, Impact, Times New Roman, Courier New y Arial. Las fuentes no se distribuyen. Ejecuta desde la raíz con destinos nuevos.
+
+```sh
+python studio/editorial.py all --out work/taller
+python skills/make-u-carousel/scripts/proof.py --out work/lectura.png work/taller/hotel/01.vectorcraft work/taller/hotel/02.vectorcraft work/taller/hotel/03.vectorcraft work/taller/hotel/04.vectorcraft
+```
+
+La primera fila contiene el diseño completo. En la segunda se oculta el texto nativo seleccionable. Permite revisar el efecto del dibujo sobre la lectura. No asigna puntuaciones de calidad. Consulta [criterio de edición](skills/make-u-carousel/references/criterio.md), [encargos ejecutables](skills/carousel-prompt/references/encargo.md) y [análisis de referencias](skills/reverse-post/references/contraprueba.md).
+
+## Estudios anteriores · 2.0
 
 [Descargar los 29 documentos de VectorCraft y sus PNG](https://github.com/manuvegax/make-u-carousel/releases/download/v2.0.0/Estudios-ArtCraft.zip) · [Catálogo de 24 ideas](skills/make-u-carousel/gallery/catalog.json) · [Cómo pasar de una referencia a otra marca](skills/make-u-carousel/references/transferencia.md)
 
