@@ -1,6 +1,6 @@
 ---
 name: reverse-post
-description: "Ingeniería inversa de un post, portada, captura, PDF o carrusel de referencia y de su guion. Se activa con «me gusta este post», «desarma esta referencia», «por qué funcionó», «haz algo con esta lógica» o un enlace que se quiera adaptar. Entrega un análisis o conecta con make-u-carousel para producir una obra propia. No se ocupa de interfaces web ni de reconstruir videos."
+description: "Ingeniería inversa de un post, portada, captura, PDF o carrusel de referencia y de su guion. Se activa con «me gusta este post», «desarma esta referencia», «por qué funcionó», «haz algo con esta lógica» o un enlace que se quiera adaptar. Incluye Stories, composición y jerarquía tipográfica. Entrega un análisis o conecta con make-u-carousel para producir una obra propia. No se ocupa de interfaces web ni de reconstruir videos."
 ---
 
 # Reverse Post
@@ -15,6 +15,8 @@ Al adaptar, separa el efecto visual de su medio. Describe qué información desa
 - Si la referencia procede de Top Carousels y tienes su MCP usa [el flujo de lectura](references/mcp.md). Para un PDF o imágenes locales abre las páginas completas y en orden numérico. Examina a tamaño móvil y amplía las decisiones dudosas. Si faltan páginas nombra exactamente cuáles, analiza el resto y no inventes el desenlace.
 - Para un post único aplica la secuencia a fijaciones dentro de la misma página: primer foco, segunda lectura, prueba, firma y salida. No inventes pasos de deslizamiento. Para una sola foto sin texto analiza encuadre, valor, gesto y contexto del pie.
 - Si solo hay un enlace inaccesible, pide capturas o el archivo necesario y da un esquema provisional. Si hay texto extraído pero faltan las imágenes limita el diagnóstico a escritura. Nunca completes detalles visuales con una plantilla imaginaria.
+
+Para referencias con texto, comparaciones de diseño o cambios de formato aplica [composición y jerarquía en la referencia](references/componer.md). Identifica los anclajes, la región que protege el diseño y la palabra que recibe énfasis. Distingue lo medible de la apariencia de peso o espaciado. Si se traslada a Story anticipa la interfaz y las interacciones.
 
 ## 2. Dos lecturas independientes
 

@@ -22,3 +22,19 @@ El programa lee los textos del original y trabaja en un proceso aislado. Exporta
 ## Prueba de regresión real
 
 En Álbum 03 el rótulo «Corrí a la mesa.» quedó dentro del recorte de la cinta y la unidad «s» del temporizador se perdió bajo el papel. Ambos seguían en el documento. La prueba devolvió cero píxeles en los dos casos. Crear una capa posterior fuera de la máscara y subir la unidad restauró su contribución. La corrección se confirmó en la exportación real y la miniatura. Repite ese ciclo si aparece una alerta. Nunca ajustes el contenido para conseguir únicamente que un script quede en verde.
+
+## Medir el fondo local y el área de lectura
+
+```sh
+python scripts/visibility.py --audit --threshold 4.5 --strict 01.vectorcraft 02.vectorcraft
+python scripts/visibility.py --insets 88 276 88 390 --strict historia.vectorcraft
+```
+
+La segunda orden activa la auditoría y reserva izquierda, arriba, derecha y abajo en píxeles de la exportación. Son los valores del [ejercicio de Story](formatos.md), no límites de una red social. Sustitúyelos según el recorte y los elementos de interfaz reales. Si las láminas tienen formatos o reservas distintos, revisa cada grupo con sus propios valores. No apliques una reserva rectangular como si comprobara automáticamente la posición de un adhesivo o una cara.
+
+- **edge** mide la menor distancia entre la tinta que cambió y el borde de la imagen. Cero justifica inspeccionar una posible pérdida. Con `--insets`, **clearance** mide la distancia a la zona reservada. Un resultado negativo sitúa parte de la contribución fuera y también falla con `--strict`. Cero en clearance indica tangencia. Un margen positivo por sí solo no descarta una máscara interior.
+- **interior** cuenta píxeles de la diferencia tras erosionar un píxel de contorno. **below** cuenta cuántos de esos píxeles caen por debajo del umbral de contraste entre exportaciones, **minimum** es el peor valor observado. Examina la proporción y su ubicación. Un mínimo aislado puede corresponder al suavizado. Un trazo muy fino puede desaparecer de la medición. Los valores ausentes y el interior vacío exigen inspección.
+- **peerInk** compara la cantidad de tinta de una misma inscripción, permitiendo dígitos distintos, en objetos sencillos de igual familia y estilo dentro de la página. Normaliza por el cuadrado del cuerpo y el área de la transformación local. El máximo de ese grupo vale 1. Busca diferencias importantes frente a sus compañeros. Distintos glifos, contornos, grupos transformados y superposiciones deliberadas también pueden explicarlas. Si todos están tapados en igual medida, este control puede no señalarlo.
+- El umbral es una referencia interna y los datos de contraste y pares son avisos interpretables. El modo estricto no los convierte en suspensos automáticos. El control solo conoce la tinta visible y no certifica accesibilidad, legibilidad ni texto íntegro.
+
+En las pruebas de esta edición, el porcentaje colocado sobre el cero conservaba tinta, pero 15 145 de 16 074 píxeles interiores quedaron por debajo de 4,5. Lo desplazamos al fondo liso. Las dos líneas de cierre de Operaciones llegaban a x = 1080 y se recortaban. Recompusimos ese texto. El código A-16 oculto tras otro paquete aportaba 496 píxeles y su densidad relativa era 0,103. Al separar los bultos aportó 4151 píxeles. En cambio, el rótulo claro de la primera maqueta de [Herbario](../gallery/edicion/firma.jpg) conserva deliberadamente bajo contraste para enseñar el fallo. Las etiquetas «ANTES» y «DESPUÉS» y el título corregido sí deben leerse.

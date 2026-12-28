@@ -1,6 +1,6 @@
 ---
 name: carousel-prompt
-description: "Redacta o mejora un prompt para crear, revisar o animar un carrusel editorial o post en ArtCraft con Make U Carousel, Claude, ChatGPT, Codex o Antigravity. Úsala ante «hazme un prompt para un carrusel», «cómo le pido un post», «convierte esta referencia en instrucciones» o invocación explícita. Para producir directamente usa make-u-carousel."
+description: "Redacta o mejora un prompt para crear, revisar o animar un carrusel editorial, Story o post en ArtCraft con Make U Carousel, Claude, ChatGPT, Codex o Antigravity. Úsala ante «hazme un prompt para un carrusel», «cómo le pido un post», «convierte esta referencia en instrucciones» o invocación explícita. Para producir directamente usa make-u-carousel."
 ---
 
 # Carousel Prompt
@@ -16,6 +16,8 @@ Identifica modo (crear, mejorar, auditar, animar, comparar), agente, público, m
 Para encargos de diseño consulta [criterios de dirección](references/direccion.md). Si tienes Make U Carousel disponible, consulta además las secciones pertinentes de sus guías de tipo, composición, capas, movimiento o difusión. Redacta instrucciones comprensibles por sí mismas aunque el receptor no tenga ninguna skill instalada. Para una corrección revisa los [ejemplos y pruebas](references/pruebas.md).
 
 En series nuevas, rediseños o peticiones de profundidad aplica [apertura y prueba](references/segunda.md). Incluye dentro del prompt qué se verá en la segunda lámina que cambia o supera la primera y qué abre hacia la tercera si existe. Indica una comprobación sin la portada y otra de las letras frente a las capas. Traduce las disciplinas solicitadas a operaciones concretas, sin cargar el encargo con efectos ajenos al tema. En un post único resuelve la segunda lectura dentro de la composición.
+
+Para prompts con texto gráfico, ajustes de letras o adaptaciones aplica [composición por formato y criterio tipográfico](references/componer.md). Especifica el ancla de lectura, qué queda libre y cómo se comprobará en cada tamaño. En una Story incluye la zona de interacción. Pide ensayar un interletrado más compacto o una negrita localizada solo si resuelve un problema concreto. No impongas a todos los estilos el mismo valor ni amplíes un encargo puntual.
 
 ## 2. Adapta la ejecución
 

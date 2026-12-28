@@ -37,4 +37,4 @@ Un herraje puede ser protagonista en ámbitos distintos. Para un taller, conserv
 
 Coloca juntas las portadas y segundas de los proyectos recientes autorizados. Oculta color y logos mentalmente. Si persiste el mismo esqueleto por costumbre, modifica eje, distancia, recurso probatorio o voz. Si son piezas de una campaña que exige continuidad, conserva la firma y cambia lo que se descubre. Evita que todos los nichos hereden un gran número, una palabra en cursiva, una esquina numerada y una pregunta al final.
 
-Consulta el [atlas](atlas.md) para ver ensayos terminados de seis de estas áreas. Las demás son rutas propuestas y pendientes de validación según marca.
+Examina el [primer atlas](atlas.md) y los [doce ensayos complementarios](variedad.md). Los 18 contextos tienen ahora secuencias de estudio disponibles. Son ejemplos de producción y lectura. Su eficacia para una marca se comprueba por separado con material y datos propios.

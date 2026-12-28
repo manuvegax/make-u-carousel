@@ -1,6 +1,6 @@
 ---
 name: make-u-carousel
-description: "Entrada de producción para crear, rediseñar, mejorar o auditar carruseles y posts para redes en ArtCraft. Incluye portadas, láminas fijas o animadas, lettering, vectores, ilustración y composición editorial. Actívala ante «hazme un carrusel», «mejora este post», «rediseña la portada» o «Make U Carousel». Para redactar solo el prompt usa carousel-prompt. Excluye carruseles web."
+description: "Entrada de producción para crear, rediseñar, mejorar o auditar carruseles y posts para redes en ArtCraft. Incluye Stories, adaptaciones de formato, espaciado y peso tipográfico, portadas, láminas fijas o animadas, lettering, vectores e ilustración. Actívala ante «hazme un carrusel», «mejora este post», «rediseña la portada» o «Make U Carousel». Para redactar solo el prompt usa carousel-prompt. Excluye carruseles web."
 ---
 
 # Make U Carousel
@@ -17,11 +17,17 @@ Antes de escoger técnica lee [dirección con recursos reales](references/recurs
 
 ## Dirección desde la evidencia
 
-Para una referencia concreta lee la skill hermana reverse-post si está disponible y examina las láminas completas antes de decidir el diseño. Usa [transferencia entre nichos](references/transferencia.md) para elegir el mecanismo que explica el tema. Para explorar ideas usa python scripts/gallery.py "tema" --full. El [catálogo](gallery/catalog.json) aporta borradores, no plantillas. El repositorio completo incluye estudios reproducibles en studio/atlas, studio/editorial.py y studio/design.py. No los renderices automáticamente para un encargo nuevo.
+Para una referencia concreta lee la skill hermana reverse-post si está disponible y examina las láminas completas antes de decidir el diseño. Usa [transferencia entre nichos](references/transferencia.md) para elegir el mecanismo que explica el tema. Para explorar ideas usa python scripts/gallery.py "tema" --full. El [catálogo](gallery/catalog.json) aporta borradores, no plantillas. El repositorio completo incluye estudios reproducibles en studio/edicion, studio/atlas, studio/editorial.py y studio/design.py. No los renderices automáticamente para un encargo nuevo.
 
 Antes de extender la portada compara en conjunto portada, primera prueba, cambio de ritmo y desenlace. Si solo cambian palabras, colores o símbolos entre proyectos, replantea la relación entre contenido y soporte. No insertes un titular, un icono y una bajada siempre en las mismas posiciones. Si la repetición permite comparar y la información avanza, consérvala. En rediseños protege también lo que el original resolvía mejor.
 
 En creación y rediseño aplica el [taller de edición y dirección de arte](references/criterio.md). Si el usuario indica que el resultado es genérico, conserva una copia, localiza el fallo en una página concreta y prueba una solución que cambie la manera de descubrir la idea. Revisa el conjunto real y el cierre antes de presentar. Para originales de VectorCraft usa scripts/proof.py cuando ayude comparar las imágenes sin texto. No fuerces este ejercicio en cambios mecánicos.
+
+## Composición y tipografía por destino
+
+Antes de colocar texto en una pieza nueva, un rediseño o una adaptación, aplica [ubicación por formato y sujeto](references/formatos.md). Determina el área disponible, el detalle intocable y el orden de lectura. Dibuja el titular en relación con la imagen. Recompón cada tamaño. En una Story reserva interfaz e interacción, incluida cualquier etiqueta o enlace previsto. En una adaptación conserva la voz y la información aprobada. Si se corrige solo un detalle respeta el resto.
+
+Para crear titulares o corregir letras aplica [interletrado, peso e interlínea](references/espaciado.md). Compara el ajuste original con una alternativa más cerrada cuando mejore el ritmo. Prueba una negrita auténtica en la palabra decisiva si la jerarquía lo necesita. Decide con el texto real exportado. Conserva el original si la prueba perjudica la lectura. No apliques el mismo ajuste al titular, al cuerpo y a las etiquetas por defecto.
 
 ## Elección creativa y segunda página
 
@@ -29,7 +35,7 @@ En creación o rediseño de series lee [guion y segunda página](references/segu
 
 Cuando pidan más profundidad revisa dos planos. En escritura identifica el hecho, la decisión y la consecuencia que falta. En composición decide qué pasa por delante, qué se lee a través y qué zonas deben quedar siempre libres. Preserva signos, cifras, glifos distintivos y texto aprobado.
 
-Selecciona solo las guías pertinentes. Usa el [atlas visual de seis ensayos](references/atlas.md) para estudiar decisiones, sin heredar su apariencia ni número de páginas.
+En encargos abiertos, nuevos nichos o quejas de repetición consulta [variedad entre proyectos](references/variedad.md). Busca por tema o acción con `python scripts/gallery.py --studies comparar --full`. Elige el caso útil y una comparación de otra industria entre los 18 estudios. Examina las tiras reales y evita heredar su aspecto o extensión. Para ajustes específicos selecciona solo las guías pertinentes.
 
 | Necesidad | Guía |
 |---|---|
@@ -38,7 +44,7 @@ Selecciona solo las guías pertinentes. Usa el [atlas visual de seis ensayos](re
 | Dibujar personajes, manos, objetos, escenarios o perspectiva | [Ilustración y continuidad](references/ilustracion.md) |
 | Recortar, montar, iluminar o integrar archivos | [Fotomontaje](references/montaje.md) |
 | Trama, grabado, sobreimpresión, metal, nácar o papel | [Acabados](references/acabados.md) |
-| Sospecha de texto tapado o desaparecido en una exportación | [Control de visibilidad por objeto](references/visibilidad.md) |
+| Texto oculto, contraste, indicios de recorte o márgenes de Story | [Control de visibilidad por objeto](references/visibilidad.md) |
 
 ## Flujo adaptativo
 

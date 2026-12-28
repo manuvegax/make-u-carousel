@@ -8,6 +8,49 @@ Tres skills en español para analizar referencias, escribir el encargo y produci
 | [Make U Carousel](skills/make-u-carousel/SKILL.md) | Diseñar, mejorar, comparar o revisar un carrusel, un post único o páginas animadas |
 | [Reverse Post](skills/reverse-post/SKILL.md) | Desarmar un post, imagen o carrusel página a página y trasladar el mecanismo a otra marca |
 
+## Edición 2.3 · Doce nichos y cuatro formatos
+
+[Descargar 47 originales de VectorCraft con sus PNG](https://github.com/manuvegax/make-u-carousel/releases/download/v2.3.0/Atlas-ArtCraft-2.3.zip) · [Textos alternativos y reproducción](studio/edicion/LECTURA.md) · [Obras y fuentes](studio/edicion/FUENTES.md)
+
+Los doce carruseles nuevos suman 42 páginas. Con los seis del atlas anterior hay un ejemplo terminado por cada uno de los 18 contextos de [dirección por sector](skills/make-u-carousel/references/sector.md). Esta edición añade también cuatro adaptaciones de un post y una hoja tipográfica. Son estudios editoriales estáticos, sin resultados de campaña atribuidos.
+
+### Antes de cambiar el tamaño, vuelve a componer
+
+![Cianotipia de Anna Atkins en una ficha cuadrada, un post 4:5, una Story y una pieza horizontal](skills/make-u-carousel/gallery/formatos/hojas.jpg)
+
+En el cuadrado el título tiene dos líneas y comparte espacio con la imagen. En la Story la fotografía puede salir de la mesa y el texto se mantiene dentro del área reservada. La guía de [colocación y formato](skills/make-u-carousel/references/formatos.md) explica cómo decidir el ancla, el recorte y el espacio de interacción.
+
+En [cuatro muestras del mismo texto](skills/make-u-carousel/gallery/formatos/peso.jpg) la línea ocupa 840, 797, 813 o 856 píxeles según el interletrado y la negrita de una sola palabra. La [prueba de espaciado y peso](skills/make-u-carousel/references/espaciado.md) ayuda a elegir, incluso cuando conviene conservar el original. Hay indicaciones específicas para [pedir la composición a otro agente](skills/carousel-prompt/references/componer.md) y para [estudiarla a partir de una referencia](skills/reverse-post/references/componer.md).
+
+### Galería de secuencias completas
+
+Elige una tira para abrir las páginas en orden. En [variedad entre proyectos](skills/make-u-carousel/references/variedad.md) hay una dirección alternativa para cada caso y una prueba de lectura de las segundas sin sus portadas.
+
+| | |
+|---|---|
+| **Moda** · Girar · [![La espalda revela hasta dónde llega la cola que la vista frontal oculta.](skills/make-u-carousel/gallery/edicion/moda.jpg)](skills/make-u-carousel/gallery/edicion/moda.jpg) | **Gastronomía** · Descomponer · [![Un limón da dos gestos distintos. La piel va a la copa y el gajo a la ostra.](skills/make-u-carousel/gallery/edicion/gusto.jpg)](skills/make-u-carousel/gallery/edicion/gusto.jpg) |
+| **Viajes y territorio** · Localizar · [![Tres personas y dos figuras de pie identifican la góndola en el plano central.](skills/make-u-carousel/gallery/edicion/viajes.jpg)](skills/make-u-carousel/gallery/edicion/viajes.jpg) | **Marca personal** · Corregir · [![La versión corregida separa el título de la planta. Los dos originales permiten comprobarlo.](skills/make-u-carousel/gallery/edicion/firma.jpg)](skills/make-u-carousel/gallery/edicion/firma.jpg) |
+| **Belleza** · Contrastar · [![Solo cambia el reflejo sobre la ilustración y se percibe otro acabado.](skills/make-u-carousel/gallery/edicion/belleza.jpg)](skills/make-u-carousel/gallery/edicion/belleza.jpg) | **Música y cultura** · Responder · [![Las trompetas toman turnos como dos voces. La segunda interrumpe el cierre de la primera.](skills/make-u-carousel/gallery/edicion/musica.jpg)](skills/make-u-carousel/gallery/edicion/musica.jpg) |
+| **Software B2B** · Depurar · [![La repetición del pedido A-17 explica por qué tres filas producen dos envíos en este ejemplo.](skills/make-u-carousel/gallery/edicion/oficina.jpg)](skills/make-u-carousel/gallery/edicion/oficina.jpg) | **Investigación de mercado** · Contar · [![Cambiar un voto de diez mueve diez puntos porcentuales. Se ve cuál cambió.](skills/make-u-carousel/gallery/edicion/mercado.jpg)](skills/make-u-carousel/gallery/edicion/mercado.jpg) |
+| **Impacto social** · Priorizar · [![La oferta ficticia se puede localizar por nombre, coste, lugar y hora.](skills/make-u-carousel/gallery/edicion/barrio.jpg)](skills/make-u-carousel/gallery/edicion/barrio.jpg) | **Salud y bienestar** · Preparar · [![Se pueden llevar dos preguntas concretas a la consulta y pedir otro ejemplo.](skills/make-u-carousel/gallery/edicion/salud.jpg)](skills/make-u-carousel/gallery/edicion/salud.jpg) |
+| **Finanzas y educación económica** · Repartir · [![Doce sobres de 20 € completan una factura de 240 €. Con cuatro meses cambia la cuota.](skills/make-u-carousel/gallery/edicion/cuentas.jpg)](skills/make-u-carousel/gallery/edicion/cuentas.jpg) | **Venta local** · Medir · [![El asa cambia el ancho de 8 a 12 cm. Girarla cambia qué dimensión del hueco importa.](skills/make-u-carousel/gallery/edicion/tienda.jpg)](skills/make-u-carousel/gallery/edicion/tienda.jpg) |
+
+Las doce series incluyen ilustración de personajes, acabado de cerámica y metal, carteles, dibujo espacial, comparación de datos y montaje de material de archivo. Siete se dibujan usando formas y texto. Cinco emplean fotografías, cianotipia o reproducciones de pinturas procedentes del programa [Open Access de The Met](https://www.metmuseum.org/policies/image-resources). No se necesita un generador de imágenes.
+
+### Probar la edición
+
+```sh
+python skills/make-u-carousel/scripts/gallery.py --studies medir --full
+python -m studio.edicion oficina musica salud --out work/estudios23
+python -m studio.edicion.formatos --out work/tipos23
+python skills/make-u-carousel/scripts/review.py openings --out work/chequeo23 work/estudios23/oficina work/estudios23/musica work/estudios23/salud
+python skills/make-u-carousel/scripts/visibility.py --strict --insets 88 276 88 390 work/tipos23/formatos/03.vectorcraft
+```
+
+El buscador encuentra un estudio por acción, tema o técnica y sugiere otra industria con la que contrastarlo. El control de aperturas separa portadas, segundas y masas en gris. La [auditoría del texto](skills/make-u-carousel/references/visibilidad.md) mide contraste local, márgenes y posibles diferencias de tinta entre rótulos repetidos. Los márgenes del ejemplo pertenecen al ensayo de Story. Revisa los de tu propio destino antes de aprobar.
+
+> $make-u-carousel Usa mis fotos y recomponlo para 4:5 y Story. Protege la mano y deja espacio para la encuesta. Prueba si el titular mejora con menos interletrado y si gana al destacar una sola palabra. Conserva la opción más clara.
+
 ## Atlas 2.2 · Seis formas de resolver la segunda página
 
 [Descargar 26 maestros de VectorCraft, 26 PNG y textos alternativos](https://github.com/manuvegax/make-u-carousel/releases/download/v2.2.0/Atlas-ArtCraft-2.2.zip) · [Leer las decisiones de diseño](skills/make-u-carousel/references/atlas.md) · [Reproducir los estudios](studio/atlas/LECTURA.md)

@@ -44,3 +44,17 @@ Elige plano de fondo, palabra, elemento que cruza y primer plano. No añadas los
 - Exportación final a 360 px y detalle a tamaño real. Comprueba pares problemáticos, finos, transparencias, cruces y punto de lectura. Usa [visibilidad](visibilidad.md) para detectar texto nativo completamente oculto. Los glifos dibujados exigen prueba visual.
 
 En el repositorio completo, `studio/atlas/teatro.py` contiene los trazados N, O y coma. `studio/atlas/orbe.py` muestra los cuatro glifos con contraformas y el arco dividido. Las dos soluciones resuelven problemas distintos. No las conviertas en logotipos de la siguiente marca.
+
+## Tres maneras de hacer que el texto gobierne el espacio
+
+**La palabra como objeto.** En [ASA](../gallery/edicion/tienda.jpg) dibuja primero los dos apoyos y la contraforma de la A. Repite la geometría de la segunda A y compensa los blancos frente a las dos curvas de la S. Interrumpe una unión si el encuentro destruye el contorno legible. Conserva la grafía exacta en el nombre de capa o en una copia editable cuando pases a curvas. El resto de datos debe poder corregirse sin rehacer el rótulo.
+
+**La palabra como bisagra.** En [Moda](../gallery/edicion/moda.jpg) «De frente» y «Por detrás» rotan en lados opuestos. La rotación hace de lomo. El vestido permanece en su orientación documentada. Mantén horizontal la frase que explica el detalle si la acción depende de leer deprisa. Verifica márgenes desde el glifo ya rotado y la tilde de DETRÁS. Si la tipografía real ocupa otro ancho, cambia el cuerpo, la caja o un corte autorizado antes de deformar caracteres.
+
+**La palabra como plano intermedio.** En [Música](../gallery/edicion/musica.jpg) el músico pasa delante del extremo de la S. Se conserva el arranque de la palabra, la curva interna y la lectura de las dos oes. Antes de llevar una silueta al frente identifica la parte irreemplazable de cada letra. Deja intactos puntos decimales, porcentajes, diacríticos, códigos y contraformas decisivas. Revisa también el contraste sobre cada zona que atraviesa la tinta.
+
+## Corte, ancho y compensación
+
+Prueba con el texto final más largo, el más corto, un número y una línea con acentos. Mide el ancho de tinta y los huecos ópticos en el archivo exportado. En un titular que ocupa varias líneas ensaya dos particiones leídas en voz alta. Conserva juntas unidad y cifra, negación y verbo, preposición y término si la pausa los rompe. Una palabra sola merece línea propia cuando cambia el sentido.
+
+Elige un condensado real si los caracteres necesitan altura para poder leerse a distancia. En una línea corta prueba una familia más ancha antes de abrir el espaciado. Para cifras comparables alinea unidades y separadores. Una palabra de gran tamaño puede parecer más pesada que su compañera con el mismo cuerpo. Ajusta por superficie de tinta, ascendentes, inclinación y remates. Compara al 100 % y en miniatura. Para un cambio de fuente repite además la prueba con la línea más próxima a cada borde.

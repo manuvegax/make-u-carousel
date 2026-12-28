@@ -39,3 +39,15 @@ Para otra campaña elige qué permanece, qué cambia y qué tiene permiso para d
 ## Revisión de taller
 
 Abre el archivo guardado. Aísla al menos un detalle en una copia y altera su estado sin desplazar el resto. Comprueba huecos, curvas al 100 %, caras ocultas, pies o manos en contacto, coherencia de luz y caída de sombras. Revisa la silueta en pequeño y el tramo de tres páginas que la contiene. Si al retirar la etiqueta ya no se entiende qué pasó, corrige el gesto o el encuadre. Para diagramas que precisan rótulos comprueba que cada etiqueta apunte a la pieza correcta.
+
+## Manos y mirada en una acción concreta
+
+Abre el [retrato de consulta](../gallery/edicion/salud.jpg) y el [intérprete](../gallery/edicion/musica.jpg). La libreta admite un perfil con contorno. En la trompeta se lee la separación de dedos por cortes de color dentro de una masa oscura. La decisión proviene del gesto y de la distancia de lectura.
+
+**Construcción sobre el objeto.** Marca en una capa de trabajo los puntos de presión y dibuja el objeto rígido completo. Señala las dos esquinas visibles de la palma, la dirección del antebrazo y qué cara está más cerca. Traza el arco de los nudillos y proyecta cada falange hacia su punto de contacto. Un dedo que se acerca al ojo se acorta en proyección y tapa parte del siguiente. Varía la silueta de cada punta y deja en segundo plano los dedos que de verdad están detrás. Si no sabes cómo se agarra el objeto, utiliza una pose propia o una referencia autorizada del mismo agarre.
+
+- En la **libreta**, una parte de la mano queda detrás del papel y las yemas pisan el borde derecho. Corta las líneas del papel bajo los dedos. Si todo el puño se sitúa por encima de la hoja, la mano parece pegada. Para una pieza de producto añade la presión o sombra corta en la zona de contacto.
+- En el **instrumento**, establece primero boquilla y boca, después orientación del tubo y altura de los pistones, por último muñeca, articulaciones y brazo. Deja hueco entre algunos dedos para que se reconozca el apoyo. Un cartel puede simplificar la mecánica. Antes de enseñar una digitación hay que verificar una posición real y mostrar las manos necesarias.
+- En el **diálogo**, conserva oído, puente de las gafas, mandíbula y nacimiento del pelo. Cambia solo los rasgos que se mueven con la intención. La expresión de duda al mirar la hoja cambia al pedir un ejemplo. Comprueba que la pupila sigue el foco, que la parte lejana de la montura sale detrás de la nariz y que la cola del globo apunta a quien habla.
+
+**Prueba de desmontaje.** Apaga el objeto. Debe quedar una postura explicable. Apaga los dedos delanteros y verifica que el objeto tiene continuidad. Enciende todo y revisa codo, muñeca, apoyos y cantidad de dedos visibles a tamaño final y ampliado. Si la mano se confunde con otra, corrige primero la silueta. Si el tamaño dificulta contar los dedos pero el gesto ya es claro, no llenes la ilustración de líneas anatómicas.

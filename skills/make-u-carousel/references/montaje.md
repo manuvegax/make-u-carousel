@@ -39,3 +39,24 @@ Si una foto es una reconstrucción o un recurso sintético identifícalo en la e
 En la versión ensayada se utilizó una capa nueva, `file.place` con `link=false`, `object.cropImage`, `object.setBounds`, un contorno superior y `layer.clippingMask.toggle`. La capa continúa recortando lo que añadas a continuación. Crea otra capa para el rótulo exterior y comprueba que no siga dentro de la máscara. La forma puede estar en el archivo y desaparecer en el PNG. Compruébalo con [la prueba por objeto](visibilidad.md) y visualmente sobre el exportado.
 
 Un documento que contiene fotografías incrustadas y geometría editable sigue siendo mixto. No anuncies que recuperaste vectores, detalle o profundidad de campo que no están en el material.
+
+## Editar una secuencia a partir de un archivo limitado
+
+Separa el tipo de imagen de la operación de montaje. Un bodegón pintado puede enseñar a componer un díptico gastronómico, pero no documenta el plato de un restaurante. Una cianotipia funciona como objeto gráfico. El crédito pertenece a la obra, y la cubierta de libro que se diseña con ella es una propuesta distinta.
+
+| Intención | Mantener | Cambiar | Control |
+|---|---|---|---|
+| [Catálogo de moda](../gallery/edicion/moda.jpg) | Proporción, orientación, color y relación con el borde inferior | Vista frontal, trasera, detalle, etiqueta | No igualar alturas recortando la cola. Tampoco deducir medidas de fotos tomadas a escalas diferentes |
+| [Bodegón editorial](../gallery/edicion/gusto.jpg) | Indicios de que los detalles pertenecen al mismo cuadro | Plano amplio, ventanas diagonales y recorte circular | Los rótulos deben quedar junto al detalle que explican. Una descripción creativa debe poder distinguirse del crédito |
+| [Cianotipia](../gallery/edicion/firma.jpg) | Eje de la rama y procedencia | Ocupación de la cubierta, espacio del título | Comparar las dos cubiertas al mismo tamaño. El ejemplo fallido queda confinado a la zona indicada |
+| [Escena de calle](../gallery/edicion/barrio.jpg) | Escala de personas, inclinación y contexto del muro | El nuevo cartel se superpone y luego ocupa toda la mesa | Diferenciar la intervención contemporánea del archivo y verificar el texto de servicio fuera de la foto |
+| Retrato documental autorizado | Expresión, detalles identificativos consentidos y relación de la mirada con el espacio | Plano de contexto, gesto, entorno que lo explica | El primer plano conserva el contexto suficiente para evitar atribuir una emoción o un testimonio falso |
+| Producto real en uso | Iluminación y distancia comparables, tono fiel en la medida posible | Plano limpio, punto de contacto, detalle de desgaste | Si una imagen no demuestra la afirmación, cambia la afirmación o pide el original necesario |
+
+## Encuadre reversible y panorámica continua
+
+En cada mesa coloca el original incrustado. Para un recorte de origen (izquierda, arriba, ancho, alto) y destino (x, y, ancho final), calcula una sola escala k = ancho final / ancho. El origen de la imagen completa queda en (x − izquierda × k, y − arriba × k). Escala ambas dimensiones del original por k. Una máscara de ancho final y alto × k limita la vista. Cierra la máscara y abre otra capa para los textos. Conserva una copia sin recorte si luego se requiere reencuadrar.
+
+En [Venecia](../gallery/edicion/viajes.jpg) se eligió una banda de 3120 × 1300 píxeles de la pintura. Las tres ventanas arrancan en x = 90, 1130 y 2170 con y = 648. Cada una mide 1040 × 1300 en el original. El límite derecho de una coincide con el izquierdo de la siguiente. El cierre reúne exactamente la misma banda. Comprueba orillas, arcos, horizonte y escala en los contactos. El texto deja libre la costura útil. Diseña para que siga funcionando si la plataforma muestra una separación entre páginas.
+
+Antes de ampliar un recorte revisa su resolución efectiva. En este ejemplo pasar de 1040 a 1080 implica una pequeña ampliación. La textura visible procede del original. No prometas recuperar información ausente. Si una costura exige recomponer o extender una imagen que sirve como evidencia, conserva los límites del archivo y cambia de dirección.

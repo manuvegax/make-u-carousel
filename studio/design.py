@@ -33,7 +33,7 @@ def start(bg):
     layer("Papel")
     rect(0,0,1080,1350,bg)
     layer("Imagen")
-def render(name,j):
+def render(name,j,size=(1080,1350)):
     folder=out/name
     folder.mkdir(exist_ok=True,parents=True)
     f=folder/f"{j:02}.vectorcraft"
@@ -42,7 +42,7 @@ def render(name,j):
     for args,data in [(["--commands","-","--export",f],json.dumps(ops).encode()),(["--in",f,"--export",img],None)]:
         r=subprocess.run([cli,"--safe-mode","run",*args],input=data,capture_output=True,timeout=130)
         if r.returncode:raise RuntimeError(r.stderr[-500:])
-    check_size(img,(1080,1350))
+    check_size(img,size)
     print(name,j,flush=True)
 def cena():
     ivory="#fff6dd"

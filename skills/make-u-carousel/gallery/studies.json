@@ -1,0 +1,200 @@
+[
+  {
+    "id": "teatro",
+    "niche": "Teatro y docencia",
+    "tags": "voz, pausa, lettering, interpretación",
+    "action": "Contrastar",
+    "layout": "Rótulo dibujado y dos lecturas sucesivas",
+    "second": "Una coma invierte lo que quiere la persona. Pronuncia ambas versiones.",
+    "guard": "Cambiar además el verbo impide aislar la pausa.",
+    "cross": "belleza",
+    "image": "atlas/teatro.jpg"
+  },
+  {
+    "id": "ciclismo",
+    "niche": "Deportes",
+    "tags": "bicicleta, dorsal, anatomía, movimiento",
+    "action": "Atribuir",
+    "layout": "Escena de llegada, detalle mecánico y reencuentro",
+    "second": "El 12 aparece en la rueda del 41. El nombre del ganador ya no basta.",
+    "guard": "El número debe leerse en la bicicleta correcta.",
+    "cross": "oficina",
+    "image": "atlas/ciclismo.jpg"
+  },
+  {
+    "id": "album",
+    "niche": "Memoria familiar",
+    "tags": "fotografía, retrato, reflejo, relato",
+    "action": "Descubrir",
+    "layout": "Lugar vacío y contraplano a través del objetivo",
+    "second": "La persona ausente hizo las fotos. La cámara da otra explicación a la silla.",
+    "guard": "Inventar una pérdida familiar cambiaría la historia.",
+    "cross": "moda",
+    "image": "atlas/album.jpg"
+  },
+  {
+    "id": "cocina",
+    "niche": "Arquitectura e interiores",
+    "tags": "planta, dibujo, perspectiva, cajones",
+    "action": "Medir",
+    "layout": "Vista espacial y doble huella sobre una planta",
+    "second": "Dos recorridos enfrentados invaden la misma franja de 20 cm.",
+    "guard": "Solo chocan en el supuesto de posición y altura descrito.",
+    "cross": "tienda",
+    "image": "atlas/cocina.jpg"
+  },
+  {
+    "id": "luna",
+    "niche": "Ciencia",
+    "tags": "astro, educación, trama, luz",
+    "action": "Explicar",
+    "layout": "Disco de tinta y modelo de iluminación",
+    "second": "La parte oscura del disco está de noche. Un objeto iluminado permite probarlo.",
+    "guard": "Separar analogía y fenómeno. Mantener la diferencia entre fase y eclipse.",
+    "cross": "cuentas",
+    "image": "atlas/luna.jpg"
+  },
+  {
+    "id": "orbe",
+    "niche": "Joyería y accesorios",
+    "tags": "objeto, metal, perla, lettering, uso",
+    "action": "Comparar",
+    "layout": "Rótulo cruzado y díptico de uso",
+    "second": "El mismo aro aparece con y sin perla a igual tamaño.",
+    "guard": "Si cambia la escala se pierde la comparación.",
+    "cross": "firma",
+    "image": "atlas/orbe.jpg"
+  },
+  {
+    "id": "moda",
+    "niche": "Moda",
+    "tags": "vestido, fotografía, archivo, prenda, museo",
+    "action": "Girar",
+    "layout": "Lomos especulares y secuencia de detalles",
+    "second": "La espalda revela hasta dónde llega la cola que la vista frontal oculta.",
+    "guard": "No invertir la foto ni recortar el bajo para igualar alturas.",
+    "cross": "album",
+    "image": "edicion/moda.jpg"
+  },
+  {
+    "id": "gusto",
+    "niche": "Gastronomía",
+    "tags": "bodegón, ingredientes, menú, pintura, cocina",
+    "action": "Descomponer",
+    "layout": "Dos esquinas ocupadas y una frase en el vacío central",
+    "second": "Un limón da dos gestos distintos. La piel va a la copa y el gajo a la ostra.",
+    "guard": "La receta es imaginaria. Conservar el vínculo visual con cada detalle.",
+    "cross": "mercado",
+    "image": "edicion/gusto.jpg"
+  },
+  {
+    "id": "viajes",
+    "niche": "Viajes y territorio",
+    "tags": "panorámica, Venecia, ciudad, pintura, archivo",
+    "action": "Localizar",
+    "layout": "Friso continuo con puntos de búsqueda",
+    "second": "Tres personas y dos figuras de pie identifican la góndola en el plano central.",
+    "guard": "No duplicar el borde de una franja ni presentar la vista histórica como actual.",
+    "cross": "ciclismo",
+    "image": "edicion/viajes.jpg"
+  },
+  {
+    "id": "firma",
+    "niche": "Marca personal",
+    "tags": "portafolio, fotografía, cianotipia, diseño, proceso",
+    "action": "Corregir",
+    "layout": "Dos maquetas de cubierta con la misma imagen",
+    "second": "La versión corregida separa el título de la planta. Los dos originales permiten comprobarlo.",
+    "guard": "El mal contraste solo pertenece a la muestra anterior.",
+    "cross": "orbe",
+    "image": "edicion/firma.jpg"
+  },
+  {
+    "id": "belleza",
+    "niche": "Belleza",
+    "tags": "acabado, textura, reflejo, maquillaje, brillo, vector",
+    "action": "Contrastar",
+    "layout": "Dos bocas registradas sobre un eje vertical",
+    "second": "Solo cambia el reflejo sobre la ilustración y se percibe otro acabado.",
+    "guard": "Una muestra ilustrada no prueba el resultado de un cosmético.",
+    "cross": "teatro",
+    "image": "edicion/belleza.jpg"
+  },
+  {
+    "id": "musica",
+    "niche": "Música y cultura",
+    "tags": "cartel, jazz, personaje, anatomía, ilustración",
+    "action": "Responder",
+    "layout": "Perfil, dos instrumentos enfrentados y planta de la sala",
+    "second": "Las trompetas toman turnos como dos voces. La segunda interrumpe el cierre de la primera.",
+    "guard": "Distancia, dirección y texto deben explicar el turno aun en silencio.",
+    "cross": "salud",
+    "image": "edicion/musica.jpg"
+  },
+  {
+    "id": "oficina",
+    "niche": "Software B2B",
+    "tags": "datos, logística, pedidos, proceso, etiquetas",
+    "action": "Depurar",
+    "layout": "Bultos axonométricos y registro de filas",
+    "second": "La repetición del pedido A-17 explica por qué tres filas producen dos envíos en este ejemplo.",
+    "guard": "Si cambia el destino, detener el envío para revisar las filas originales.",
+    "cross": "ciclismo",
+    "image": "edicion/oficina.jpg"
+  },
+  {
+    "id": "mercado",
+    "niche": "Investigación de mercado",
+    "tags": "datos, gráfico, encuesta, porcentaje, estadística",
+    "action": "Contar",
+    "layout": "Cifra monumental y filas de puntos",
+    "second": "Cambiar un voto de diez mueve diez puntos porcentuales. Se ve cuál cambió.",
+    "guard": "No confundir muestra mayor con muestra representativa.",
+    "cross": "gusto",
+    "image": "edicion/mercado.jpg"
+  },
+  {
+    "id": "barrio",
+    "niche": "Impacto social",
+    "tags": "accesibilidad, cartel, fotografía, comunidad, lectura",
+    "action": "Priorizar",
+    "layout": "Anuncio pegado en diagonal y cartel tipográfico a sangre",
+    "second": "La oferta ficticia se puede localizar por nombre, coste, lugar y hora.",
+    "guard": "No presentar el anuncio de muestra como un evento real.",
+    "cross": "salud",
+    "image": "edicion/barrio.jpg"
+  },
+  {
+    "id": "salud",
+    "niche": "Salud y bienestar",
+    "tags": "diálogo, personaje, anatomía, anotación, consulta",
+    "action": "Preparar",
+    "layout": "Retrato de perfil y libreta ocupando la página",
+    "second": "Se pueden llevar dos preguntas concretas a la consulta y pedir otro ejemplo.",
+    "guard": "Evitar datos personales, diagnóstico y recomendaciones individualizadas.",
+    "cross": "barrio",
+    "image": "edicion/salud.jpg"
+  },
+  {
+    "id": "cuentas",
+    "niche": "Finanzas y educación económica",
+    "tags": "ahorro, datos, calendario, sobres, presupuesto",
+    "action": "Repartir",
+    "layout": "Almanaque y doce sobres contables",
+    "second": "Doce sobres de 20 € completan una factura de 240 €. Con cuatro meses cambia la cuota.",
+    "guard": "Mantener visible el dinero ya apartado y los supuestos.",
+    "cross": "luna",
+    "image": "edicion/cuentas.jpg"
+  },
+  {
+    "id": "tienda",
+    "niche": "Venta local",
+    "tags": "cerámica, producto, materiales, lettering, esmalte",
+    "action": "Medir",
+    "layout": "Marca dibujada, alzado acotado y giro en planta",
+    "second": "El asa cambia el ancho de 8 a 12 cm. Girarla cambia qué dimensión del hueco importa.",
+    "guard": "Anclar las cotas a las dos siluetas y mantener escala común en planta.",
+    "cross": "cocina",
+    "image": "edicion/tienda.jpg"
+  }
+]

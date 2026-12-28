@@ -21,6 +21,8 @@ Si una pieza emplea recortes, relieve o fotomontaje, sigue la [prueba por objeto
 
 Para colores sólidos sRGB usa `python scripts/review.py contrast 171716 F4EFDF`. Objetivo inicial de trabajo de 4,5:1 en información esencial, usando [WCAG 2.2](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) como referencia. No certifiques conformidad o legibilidad a partir del color por sí solo. En imagen variable exporta fondo compuesto sin texto, máscara de los glifos y arte final a idéntica escala. Usa `python scripts/review.py local final.png fondo.png mascara.png`. La máscara debe ser opaca en escala de grises con blanco para el núcleo y negro fuera. El comando considera valores desde 250 sobre 255 y compara la tinta final con el fondo en los mismos puntos. Revisa manualmente los mínimos y evita cambios de registro. Si el texto se pierde, busca otra zona, cambia encuadre o modifica solo el fondo receptor antes de añadir contornos.
 
+En series con formatos diferentes verifica cada zona útil según [la adaptación](formatos.md). Inspecciona sujetos, logos y texto por separado. Comprueba el fondo local y los márgenes de la tinta mediante [visibility.py](visibilidad.md). Para una colección compara en [dos hojas de contacto](variedad.md) cómo funciona cada segunda lámina sin su portada.
+
 ## Veredicto
 
 Para cada fallo indica página, evidencia, causa, arreglo y nueva comprobación. Distingue «comprobado», «requiere ajuste» y «sin verificar». Entrega archivos ordenados. Una puntuación estética inventada no sustituye la comparación real.

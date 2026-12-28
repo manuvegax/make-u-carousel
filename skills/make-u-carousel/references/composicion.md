@@ -1,5 +1,7 @@
 # Dirección de arte y espacio
 
+En una adaptación resuelve primero [la zona disponible y el ancla](formatos.md). Para comparar varias campañas prueba [portadas y segundas en paralelo](variedad.md).
+
 ## Retícula flexible
 
 Sobre 1080 × 1350 ensaya márgenes de 84–108 px y calles de 24–36 px. Con márgenes de 90, seis columnas y cinco calles de 30 resultan columnas de 125 px. Sitúa el borde de la columna i, desde cero, en 90 + 155i. El ancho de n columnas es 155n − 30. Una base de 12 px ayuda al ritmo vertical. Ajusta por tinta, no fuerces todo a la cuadrícula. Revisa recortes de destino y miniatura por separado.

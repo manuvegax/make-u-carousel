@@ -1,5 +1,7 @@
 # Composición de letras
 
+Consulta [interletrado y peso](espaciado.md) para comparar cuatro tratamientos de una misma frase y [formatos](formatos.md) para ver cómo cambia de posición.
+
 ## Construir una voz con tipografía
 
 Lee el titular en voz alta. Localiza el verbo, la palabra que altera el sentido y la pausa. Dibuja la masa del titular antes de decorarla. La palabra dominante debe cambiar lo que se comprende. Prueba cómo funciona el conjunto al ocultar el color y los elementos secundarios. Una cita larga puede pedir un bloque sereno con una interrupción mínima. Una cifra comparativa puede pedir alineación tabular. Un post poético admite más silencio y una escala distinta.

@@ -45,3 +45,19 @@ En planos y gráficos prioriza cota, unidad, dirección y escala. Usa un segundo
 ## Descarte y entrega
 
 Compara la pieza con efectos, sin ellos, al 100 % y al ancho previsto. Comprueba puntos empastados, halos claros, degradados con bandas, contornos que tiemblan, cruces de máscaras y pérdida de acentos. Inspecciona la salida móvil después de comprimir cuando se conozca la ruta. Corrige en la fuente y conserva la receta editable. Para usar el ejemplo como biblioteca del repositorio completo, consulta las funciones dots y mountain en `studio/atlas/luna.py`, clipping en `album.py` y hoop y pearl en `orbe.py`. No dependas de estos archivos si solo se instaló la skill.
+
+## Dirigir la luz por material
+
+Antes del acabado, dibuja en un margen de trabajo la fuente dominante, el plano de apoyo y una franja de entorno susceptible de reflejarse. Prueba el material sobre una pequeña porción del objeto y míralo al tamaño final. Mantén el borde exterior, el giro de la forma y la sombra de contacto en capas distintas. Cambia una propiedad cada vez. Si al apagar el grano la taza pierde el volumen, todavía falta modelar la forma.
+
+| Superficie | Construcción en el maestro | Señal que pide corregir |
+|---|---|---|
+| Metal pulido | Coloca una secuencia de bandas del entorno, con una transición estrecha entre claro y oscuro. Recorta cada banda por pieza y adapta la dirección al borde curvo | Un bisel idéntico en toda la silueta hace que parezca una pegatina |
+| Cera y pigmento | Una masa de color, variación suave hacia el canto, plano de corte y destello corto donde cambia la inclinación | Mismo reflejo duro que el tubo metálico o plano de corte sin espesor |
+| Superficie húmeda | Conserva el tono de base. Interrumpe el trazo brillante cuando cambia la normal y agrupa puntos pequeños cerca de la cresta | Trazar todo el contorno en blanco inventa otra forma |
+| Esmalte cerámico | Cuerpo de transición amplia, interior más oscuro, luz del borde elíptico y reflejo discontinuo que describe la curvatura. Reserva un pie de barro más mate | El asa parece de otro material, la boca es plana o el moteado sigue recto sobre el hueco |
+| Tela y bordado | Conserva de la foto los pliegues largos y el relieve corto de los hilos. Recorta un motivo identificable antes de acercarte más. Si se ilustra, las líneas siguen la caída | Los motivos cruzan las costuras sin desviarse o se repiten como una trama plana |
+
+**Control de comparación.** En [Belleza](../gallery/edicion/belleza.jpg) las dos bocas proceden del mismo trazado y pigmento. La segunda añade solamente los reflejos. Oculta ese grupo y superpón las siluetas. En [Tienda](../gallery/edicion/tienda.jpg) el moteado conserva una semilla y unas coordenadas locales al cambiar de escala. Debe acompañar al objeto. Evita redistribuirlo al azar en cada lámina si representa una pieza única.
+
+**Geometría después del acabado.** Una sombra no forma parte de una cota. Sitúa las guías en los extremos de la silueta y mide desde ellas. En la taza, 640 unidades de dibujo representan 8 cm y el extremo del asa llega a 960 unidades, 12 cm. La segunda usa 76 píxeles por centímetro y las dos plantas usan 41. Cambiar de escala entre vistas exige acotar de nuevo. Dentro de la comparación las dos escalas coinciden.
