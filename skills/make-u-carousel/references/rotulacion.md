@@ -58,3 +58,44 @@ En el repositorio completo, `studio/atlas/teatro.py` contiene los trazados N, O 
 Prueba con el texto final más largo, el más corto, un número y una línea con acentos. Mide el ancho de tinta y los huecos ópticos en el archivo exportado. En un titular que ocupa varias líneas ensaya dos particiones leídas en voz alta. Conserva juntas unidad y cifra, negación y verbo, preposición y término si la pausa los rompe. Una palabra sola merece línea propia cuando cambia el sentido.
 
 Elige un condensado real si los caracteres necesitan altura para poder leerse a distancia. En una línea corta prueba una familia más ancha antes de abrir el espaciado. Para cifras comparables alinea unidades y separadores. Una palabra de gran tamaño puede parecer más pesada que su compañera con el mismo cuerpo. Ajusta por superficie de tinta, ascendentes, inclinación y remates. Compara al 100 % y en miniatura. Para un cambio de fuente repite además la prueba con la línea más próxima a cada borde.
+
+## Experimentar con una palabra sin perder su lectura
+
+Haz un testigo con texto editable y el significado completo. Nombra la idea física que probarás, como dividir, entrelazar, comprimir, sostener o dejar pasar luz. Elige una palabra que contenga el conflicto y deja los demás mensajes en tipos que se puedan corregir. Si se puede intercambiar el efecto con el de cualquier otro título sin perder el sentido, vuelve al verbo.
+
+### Cuándo diseñar letras nuevas
+
+| Problema | Primer ensayo | Condición para conservarlo |
+|---|---|---|
+| Un titular no cabe | Compara partición, familia condensada real, eje de ancho disponible e interletrado óptico. Cambia una sola variable por prueba | La línea sigue teniendo huecos interiores, signos y pausas reconocibles |
+| Una acción atraviesa el nombre | Localiza los trazos que admiten interrupción y dibuja un frente y un fondo independientes | La palabra se recupera aun si el lector empieza mirando el objeto |
+| Dos términos se responden | Empareja alturas aparentes con dibujos de contraste distinto o un cambio controlado de peso | Se sigue leyendo la relación y las dos voces no compiten por todas las palabras |
+| La cifra es el motivo | Conserva dos rasgos que la distingan, ensaya el cruce y repite cifra y unidad en texto | La cifra se lee fuera de contexto y el dato completo se puede copiar |
+| Una letra funciona como ventana | Prueba la foto completa debajo, el contorno compuesto sobre ella y el dato fuera de la máscara | El detalle visible sigue aportando información y la contraforma conserva su dirección |
+| La palabra necesita un gesto original | Dibuja primero los dos glifos difíciles y una letra que fije el grosor. Construye el resto en relación con ellos | Puede leerse en una tinta, antes de aplicar textura o profundidad |
+
+### Taller de MEDIA
+
+La propuesta de [Media hogaza](../gallery/miga/media.jpg) corta la palabra y permite pedir media. Guarda la grafía literal también fuera de los contornos. El estudio la recupera en «Con media basta» y «Media hogaza». Las cinco letras son vectores editables por nodos. El texto de servicio se conserva como texto nativo.
+
+1. Prueba la palabra entera y luego las filas ME y DIA. La primera fila tiene dos masas anchas. La segunda compensa la I estrecha con el volumen de D y A. Alinea por extremos visibles en vez de dar la misma anchura a cada caja.
+2. Fija los hitos. La M necesita el ángulo interior y dos apoyos, la E los tres brazos, la D su contraforma curva y el asta, la I una barra separada y la A un ojo abierto y su travesaño. Ajusta separaciones mirando el blanco resultante. Protege tildes y puntos en otras palabras.
+3. Dibuja en una tinta. Invierte el recorrido de los huecos cuando lo precise la regla de relleno. Revisa D y A sobre dos fondos. Si el hueco se rellena, corrige el trazado compuesto antes de duplicar la palabra.
+4. Genera dos instancias del mismo dibujo. Deja la clara completa y limita la amarilla con un plano diagonal. En otra capa abre una franja del color del soporte. En esta mesa de 1080 la franja mide unos 45 px en vertical. Su ángulo corta bordes de E y D sin borrar el centro de la A. En un fondo fotográfico usa una máscara que realmente deje ver el soporte.
+5. Prueba el cruce al ancho de publicación y a 360 px. Si la I parece un fragmento de D, recupera separación. Si la E se vuelve F, baja el cruce o ensancha su pie. Si se perciben dos palabras independientes, reduce el salto vertical, recupera una alineación o vuelve a la línea completa.
+6. Haz que el siguiente plano responda al gesto. La miga expuesta enseña la superficie del corte. En el cierre se mantiene la silueta y cambia el rebanado. El corte tipográfico ya terminó su trabajo.
+
+### Taller de la cifra atravesada
+
+En [Horno](../gallery/miga/horno.jpg) dos aros hacen el ocho. El de abajo es más ancho. Una faja inclinada cruza la cintura y la línea «Recién salido» sigue su ángulo. Sus contraformas quedan libres. Tapa la línea inferior y comprueba qué se interpreta. En un comercio el ocho podría ser precio, hora, cantidad o aniversario. La pregunta «¿A qué hora?» resuelve la categoría. En la segunda página los dos aros pasan a ser relojes. Las cifras digitales permiten distinguir mañana y tarde sin depender de la aguja.
+
+Cuando el encargo requiera comunicar una hora exacta ya en la portada, escribe la hora completa en texto nativo junto al motivo. Nunca ocultes decimales, signos de moneda, porcentajes, plazos, negaciones o unidades bajo el argumento del juego visual.
+
+### Banco de sustitución y decisión
+
+- Para cada rótulo vivo guarda familia y variante reales, cuerpo, ancho de tinta, tracking, separación entre líneas, altura de mayúscula y distancia al borde relevante. Indica la unidad del programa. Un valor de tracking no se traslada literalmente entre motores.
+- Compara tres exportaciones con la misma caja. Una original, una con espaciado ajustado y otra con la palabra decisiva en peso superior. Si el peso nuevo se adueña del primer foco sin justificación, vuelve al anterior. Si se cierran pares puntuales, corrígelos antes de abrir la línea entera.
+- Ensaya una sustitución difícil. En un cartel de día cambia «hoy» por «miércoles» en una copia. En una promoción prueba 8 y 18 con su unidad. Decide qué remonta a otra línea, qué parte admite una variante más estrecha y cuándo toca dibujar otro rótulo. Nunca liberes el archivo de prueba como oferta real.
+- Haz una lectura literal sin contexto y una segunda lectura con la pieza completa. En glifos dibujados revisa especialmente B/8, O/0, I/l/1 y el interior de R, A y D. Un informe automático de objetos de texto no examina esas formas. Si una lectura alternativa afecta el dato, corrige la portada aunque se aclare al deslizar.
+
+Los estudios completos están en `studio/miga/media.py` y `studio/miga/horno.py` dentro del repositorio. Para decidir una negrita o condensación antes de dibujar consulta [pruebas de espaciado](espaciado.md).

@@ -1,0 +1,109 @@
+{
+  "marca": "MIGA",
+  "rasgos": {
+    "voz": "Quien atiende en el mostrador te habla de tú. La invitación termina en una acción concreta o un detalle cotidiano.",
+    "color": "Vino y crema sostienen el contraste. El amarillo limón señala qué mirar. El rojo frambuesa admite grandes superficies.",
+    "huella": "Tres incisiones inclinadas. Pueden aparecer como marca breve o formar parte del objeto que explica la historia.",
+    "letra": "La serif ancha comparte el tono de conversación con su cursiva. El palo seco resuelve instrucciones. Los datos de oficio pueden ir en monoespaciada."
+  },
+  "piezas": [
+    {
+      "id": "manos",
+      "paginas": 3,
+      "encargo": "Llenar el taller del sábado",
+      "apertura": "proceso",
+      "composicion": "gesto en negativo",
+      "prueba": "ampliación",
+      "cierre": "invitación",
+      "segunda": "La mano ocupa la foto y la flecha aísla un hilo de masa. El reto es conservarlo entero.",
+      "cambia": "La acción del taller ocupa el primer plano. La fecha llega cuando el lector ya tiene un reto.",
+      "evidencia": {
+        "voz": "Trae las manos. El delantal va por casa.",
+        "huella": "Entra en la esquina oscura y reaparece sobre el cartel rojo.",
+        "letra": "La cursiva se reserva para ser pan y la oferta de delantal."
+      }
+    },
+    {
+      "id": "higo",
+      "paginas": 3,
+      "encargo": "Presentar la tostada de temporada",
+      "apertura": "producto",
+      "composicion": "cenital con franja",
+      "prueba": "recuento",
+      "cierre": "despiece",
+      "segunda": "Se pueden contar cuatro esquinas de higo y un arándano central en una tostada.",
+      "cambia": "La geometría de los ingredientes dicta la jerarquía. El cierre levanta las capas del producto.",
+      "evidencia": {
+        "color": "Banda amarilla bajo la foto y fondo vino al contar.",
+        "huella": "Tres cortes en el margen derecho del recuento.",
+        "letra": "HIGO en palo seco muy pesado. La cursiva deja sobre pan en segundo término."
+      }
+    },
+    {
+      "id": "media",
+      "paginas": 3,
+      "encargo": "Pedir medio pan sin confundir cantidad y corte",
+      "apertura": "dilema",
+      "composicion": "palabra seccionada",
+      "prueba": "sección fotografiada",
+      "cierre": "elección",
+      "segunda": "Media hogaza vista por su canto. Se corta al pedirla.",
+      "cambia": "El corte se ensaya en la letra. El texto de la foto fija la cantidad y la comparación distingue el rebanado.",
+      "evidencia": {
+        "voz": "¿Cómo te la llevas?",
+        "color": "Una diagonal separa crema y amarillo contra el rojo.",
+        "letra": "Con media basta vuelve a la cursiva después del rótulo."
+      }
+    },
+    {
+      "id": "turno",
+      "paginas": 3,
+      "encargo": "Presentar a Vera y hacer visible el trabajo de madrugada",
+      "apertura": "personaje",
+      "composicion": "perfil a contraluz gráfico",
+      "prueba": "hora y gesto",
+      "cierre": "relevo",
+      "segunda": "A las 04:10 el pan ya pasa por las manos de Vera. Se recorta el rostro para mirar el agarre.",
+      "cambia": "El pan conecta el retrato y la ampliación. Al final cambian el párpado y la postura.",
+      "evidencia": {
+        "voz": "A las ocho te toca a ti. Y a Vera, el desayuno.",
+        "huella": "La greña de la hogaza repite las tres incisiones.",
+        "color": "El círculo de luz se convierte en fondo de la hora.",
+        "letra": "La cursiva en está de pie vuelve al nombrar el desayuno."
+      }
+    },
+    {
+      "id": "horno",
+      "paginas": 3,
+      "encargo": "Coordinar recogidas del sábado",
+      "apertura": "hora",
+      "composicion": "número monumental",
+      "prueba": "horarios simultáneos",
+      "cierre": "reserva",
+      "segunda": "Dos relojes y sus cifras distinguen las hornadas de las ocho y las cuatro de la tarde.",
+      "cambia": "La faja cruza el ocho. Los dos aros reaparecen en las esferas y el cierre se puede leer como un resguardo.",
+      "evidencia": {
+        "voz": "Si vienes a las diez, te lo guardo.",
+        "huella": "Tres cortes al pie del cartel y del resguardo.",
+        "color": "El primer reloj hereda el amarillo de los dos ojos del ocho."
+      }
+    },
+    {
+      "id": "ruta",
+      "paginas": 3,
+      "encargo": "Explicar cómo encontrar el local ficticio",
+      "apertura": "pista",
+      "composicion": "fachada lateral",
+      "prueba": "itinerario",
+      "cierre": "llegada",
+      "segunda": "La flecha marca el giro a la derecha en la fuente hasta la pequeña casa con el rótulo PAN.",
+      "cambia": "El color de la puerta orienta. El plano se lee desde abajo. El cierre se acerca al cristal.",
+      "evidencia": {
+        "voz": "Busca la puerta amarilla. En la fuente, a la derecha.",
+        "huella": "Las tres incisiones están en el cristal y se ven de cerca al final.",
+        "color": "El amarillo identifica la puerta y después la entrada del plano.",
+        "letra": "La cursiva nombra la pista. ABIERTO adopta la forma de rótulo de calle."
+      }
+    }
+  ]
+}

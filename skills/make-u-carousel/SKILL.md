@@ -1,6 +1,6 @@
 ---
 name: make-u-carousel
-description: "Entrada de producción para crear, rediseñar, mejorar o auditar carruseles y posts para redes en ArtCraft. Incluye Stories, adaptaciones de formato, espaciado y peso tipográfico, portadas, láminas fijas o animadas, lettering, vectores e ilustración. Actívala ante «hazme un carrusel», «mejora este post», «rediseña la portada» o «Make U Carousel». Para redactar solo el prompt usa carousel-prompt. Excluye carruseles web."
+description: "Entrada de producción para crear, rediseñar, mejorar o auditar carruseles y posts para redes en ArtCraft. Incluye campañas de una misma marca, identidad entre publicaciones, fotografía, Stories, adaptaciones de formato, espaciado y peso tipográfico, portadas, láminas fijas o animadas, lettering, vectores e ilustración. Actívala ante «hazme un carrusel», «mejora este post», «rediseña la portada» o «Make U Carousel». Para redactar solo el prompt usa carousel-prompt. Excluye carruseles web."
 ---
 
 # Make U Carousel
@@ -23,6 +23,10 @@ Antes de extender la portada compara en conjunto portada, primera prueba, cambio
 
 En creación y rediseño aplica el [taller de edición y dirección de arte](references/criterio.md). Si el usuario indica que el resultado es genérico, conserva una copia, localiza el fallo en una página concreta y prueba una solución que cambie la manera de descubrir la idea. Revisa el conjunto real y el cierre antes de presentar. Para originales de VectorCraft usa scripts/proof.py cuando ayude comparar las imágenes sin texto. No fuerces este ejercicio en cambios mecánicos.
 
+## Una marca en varios carruseles
+
+Cuando haya publicaciones relacionadas, un calendario, una identidad que conservar o quejas de repetición, usa [dirección de una misma marca](references/identidad.md). Separa lo aprobado de lo observado. Identifica la función que distingue cada pieza y determina qué se sigue reconociendo al retirar la firma. Para una tanda compara entre sí portadas, segundas y cierres, además de recorrer cada historia en orden. El estudio [MIGA](gallery/miga/serie.json) ofrece seis secuencias completas. Si hay imágenes locales, scripts/campaign.py permite localizar posibles repeticiones entre páginas de distintas series.
+
 ## Composición y tipografía por destino
 
 Antes de colocar texto en una pieza nueva, un rediseño o una adaptación, aplica [ubicación por formato y sujeto](references/formatos.md). Determina el área disponible, el detalle intocable y el orden de lectura. Dibuja el titular en relación con la imagen. Recompón cada tamaño. En una Story reserva interfaz e interacción, incluida cualquier etiqueta o enlace previsto. En una adaptación conserva la voz y la información aprobada. Si se corrige solo un detalle respeta el resto.
@@ -40,10 +44,11 @@ En encargos abiertos, nuevos nichos o quejas de repetición consulta [variedad e
 | Necesidad | Guía |
 |---|---|
 | Elegir una prueba propia de la audiencia o cambiar de industria | [Dirección por sector](references/sector.md) |
-| Construir glifos, ligaduras, cruces y volumen | [Rotulación y profundidad](references/rotulacion.md) |
-| Dibujar personajes, manos, objetos, escenarios o perspectiva | [Ilustración y continuidad](references/ilustracion.md) |
-| Recortar, montar, iluminar o integrar archivos | [Fotomontaje](references/montaje.md) |
+| Construir glifos, seccionar palabras o convertir cifras en imágenes | [Rotulación y profundidad](references/rotulacion.md) |
+| Dibujar personajes recurrentes, manos en contacto, objetos y perspectiva | [Ilustración y continuidad](references/ilustracion.md) |
+| Dirigir una campaña fotográfica, montar, iluminar o integrar archivos | [Fotomontaje](references/montaje.md) |
 | Trama, grabado, sobreimpresión, metal, nácar o papel | [Acabados](references/acabados.md) |
+| Tipografía pro en PhotoCraft (`T⚡`), profundidad Z y vidrio óptico (Liquid Glass) | [Principios de Photoshop](references/photoshop.md) |
 | Texto oculto, contraste, indicios de recorte o márgenes de Story | [Control de visibilidad por objeto](references/visibilidad.md) |
 
 ## Flujo adaptativo
@@ -52,7 +57,7 @@ En encargos abiertos, nuevos nichos o quejas de repetición consulta [variedad e
 2. **Elige qué mejorar.** En una revisión inspecciona el original antes de decidir. Identifica la primera pérdida de comprensión y su causa. Edita una copia versionada, limita el cambio a lo pedido y compara con el control. Si solo cambia el cuerpo de la página 4, conserva las otras y revisa los dos enlaces adyacentes.
 3. **Escribe y ordena.** Aplica [narrativa, difusión y medición](references/editorial.md). Asigna a cada página pregunta, texto exacto, evidencia, función visual y enlace. En una pieza larga comprueba el arco en miniatura. Suprime páginas sin función. Un post resuelve el mensaje por sí solo.
 4. **Dirige.** Consulta [tipografía](references/tipo.md) y [composición](references/composicion.md). Si el brief es abierto, compara dos enfoques realmente distintos con el mismo contenido. Decide cuál representa mejor la idea y prueba la portada, la segunda y el interior más difícil si lo hay. Si ya hay un sistema aprobado, resuelve el riesgo dentro de él. Evita presentar un menú de opciones cuando se ha delegado el criterio.
-5. **Construye.** Abre [producción nativa](references/artcraft.md) antes de operar y [capas e ilustración](references/capas.md) cuando haya elementos superpuestos. Mantén fuentes editables y vínculos recuperables. Para material animado sigue además [movimiento](references/movimiento.md). En entornos con Motionsmith y reglas de video obligatorias aplícalas desde el comienzo del trabajo audiovisual, conservando ArtCraft como motor elegido.
+5. **Construye.** Abre [producción nativa](references/artcraft.md) antes de operar, [principios de Photoshop](references/photoshop.md) cuando produzcas en PhotoCraft con tipografía display (`T⚡`), relieve focal o vidrio óptico, y [capas e ilustración](references/capas.md) cuando haya elementos superpuestos. Mantén fuentes editables y vínculos recuperables. Para material animado sigue además [movimiento](references/movimiento.md). En entornos con Motionsmith y reglas de video obligatorias aplícalas desde el comienzo del trabajo audiovisual, conservando ArtCraft como motor elegido.
 6. **Comprueba y corrige.** Sigue [control de calidad](references/revision.md). Examina exportaciones reales, corrige el origen, vuelve a exportar y verifica las zonas afectadas. Distingue hallazgos de hipótesis. Si la corrección falla dos veces identifica el supuesto equivocado y cambia de composición o técnica.
 7. **Entrega.** Carpetas por versión con fuentes nativas, imágenes o clips numerados en orden y vista general cuando aporte. Incluye texto alternativo y pie si forman parte del encargo. Resume decisión, pruebas, limitaciones y sustituciones reales. No publiques en redes, compres recursos, generes voces ni contrates servicios sin autorización específica y conocimiento del coste.
 

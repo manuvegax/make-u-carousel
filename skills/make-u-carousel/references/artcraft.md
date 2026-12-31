@@ -9,7 +9,7 @@ Ejecuta desde esta skill `python scripts/artcraft.py doctor`. Busca en PATH y en
 | Aplicación | Uso | Prueba |
 |---|---|---|
 | VectorCraft | Mesas, formas, tipografía, trazados, grupos y máscaras | Guardar .vectorcraft y reabrir para exportar PNG |
-| PhotoCraft | Recortes, fotomontaje y ajuste de color | Conservar fuente por capas y revisar transparencia |
+| PhotoCraft | Recortes, fotomontaje, tipografía display (`T⚡`), vidrio óptico y ajuste de color (ver [photoshop.md](photoshop.md)) | Conservar fuente `.pcraft` por capas y `fx` editables, revisar transparencia y bordes al 100 % |
 | DesignCraft | Páginas, estilos y marcos enlazados si está disponible | Revisar desborde, fuentes y orden de páginas |
 | AniCraft | Símbolos, línea temporal, fotogramas clave | Reabrir .anicraft e inspeccionar poses |
 | EffectCraft o FilmCraft | Acabado por capas y montaje | Comprobar alfa, duración y reproducción |

@@ -60,3 +60,38 @@ En cada mesa coloca el original incrustado. Para un recorte de origen (izquierda
 En [Venecia](../gallery/edicion/viajes.jpg) se eligió una banda de 3120 × 1300 píxeles de la pintura. Las tres ventanas arrancan en x = 90, 1130 y 2170 con y = 648. Cada una mide 1040 × 1300 en el original. El límite derecho de una coincide con el izquierdo de la siguiente. El cierre reúne exactamente la misma banda. Comprueba orillas, arcos, horizonte y escala en los contactos. El texto deja libre la costura útil. Diseña para que siga funcionando si la plataforma muestra una separación entre páginas.
 
 Antes de ampliar un recorte revisa su resolución efectiva. En este ejemplo pasar de 1040 a 1080 implica una pequeña ampliación. La textura visible procede del original. No prometas recuperar información ausente. Si una costura exige recomponer o extender una imagen que sirve como evidencia, conserva los límites del archivo y cambia de dirección.
+
+## Fotografía de campaña contemporánea
+
+Escoge una relación entre cámara, producto y persona que tenga sentido para esa marca. Separa de entrada las fotos del producto real, las de uso, las de autor, las de atmósfera y las referencias que solo sirven para estudiar. Confirma qué se puede recortar, editar, publicar y redistribuir. Una licencia para una cuenta puede excluir un repositorio abierto. Registra la procedencia y el recorte junto al original.
+
+### Del encargo a la hoja de toma
+
+Escribe una línea de dirección por imagen. Debe indicar sujeto, acción concreta, ángulo, dirección y dureza de luz, superficie, práctica de uso, espacio de texto y detalle que se mantendrá en la página siguiente. En material existente describe lo que hay y ajusta el encargo a sus posibilidades. Si se va a fotografiar, reserva una toma limpia, otra con acción y una de detalle manteniendo el estado del producto.
+
+| Intención | Preparación para una toma nueva | Decisión frente a un archivo existente | Enlace a la segunda página |
+|---|---|---|---|
+| Oficio bajo luz lateral | Separa sujeto del fondo, ilumina la textura de lado, aparta reflejos del gesto | Usa el espacio oscuro natural. Protege polvo, vapor y filamentos | Amplía la transición entre mano y materia |
+| Bodegón gráfico | Cámara perpendicular a la mesa, sombra breve, bordes con ritmo y una excepción | Localiza la unidad completa que pueda aislarse sin alterar cantidades | Pasa del patrón a una unidad contable |
+| Campaña de color duro | Un fondo, una dirección de sombra, objeto elevado si la sombra explica la forma | Compara el borde iluminado y el lado en sombra con el resto del lote | El segundo encuadre descubre la fuente de una silueta o una escala |
+| Uso cercano con flash directo | Punto de vista participante, gesto imperfecto y fondo con un elemento de contexto | Conserva la caída rápida de luz y revisa reflejos en etiquetas y piel | El detalle explica la acción interrumpida |
+| Material en macro | Luz rasante, plano de foco sobre la diferencia y una vista de escala | Comprueba detalle efectivo al tamaño final. Identifica compresión y halos | Muestra el sitio exacto del recorte en el objeto completo |
+| Retrato ambiental | Mirada y oficio en el mismo plano de intención, herramienta en uso y espacio respirable | Comprueba consentimiento, elementos identificativos y sentido de la mirada | Cambia de quién actúa a qué hace o qué dejó terminado |
+
+Para nuevos encargos, elige un objeto de apoyo porque da escala, apunta una dirección o conserva contexto. Retíralo si podría cambiarse por cualquier objeto vistoso sin pérdida de información. Evita que un accesorio parezca incluido en el precio. En archivos documentales conserva el contexto necesario para interpretar el gesto.
+
+### Continuidad y acabado
+
+1. Ordena por estado del producto, después por luz y escala. Busca marcas repetibles como una costura o una veta. Dos objetos parecidos no prueban un antes y después. Si solo hay un original, cambia de escala y explica el detalle sin fingir un instante nuevo.
+2. Traza el recorte de feed y el de Story sobre una copia de trabajo. Marca región intocable, borde que puede respirar y calle de letra. Comprueba pérdida de dedos, bordes de envase, marca de talla, puntas y reflejos. Si la Story pierde la prueba, conserva el plano completo en una ventana y recompón el texto.
+3. En PhotoCraft conserva el original y versiones. Ajusta primero el balance en una zona que de verdad sea neutra o con una referencia de toma. Separa corrección del sujeto, limpieza de fondo y acento gráfico. En producto, compara con una referencia aprobada antes de teñir reflejos. Conserva variación natural de piel y material. Un canal recortado en origen puede requerir otra toma.
+4. Revisa el borde al 100 % sobre fondo claro y oscuro. Inspecciona pelo, harina, transparencias y huecos. Mantén la sombra de contacto ligada al plano que la recibe. Si cambia el fondo, comprueba dirección, dureza y contaminación de color. Una foto de evidencia debe seguir documentando lo mismo.
+5. Compara las imágenes por pares al tamaño de salida. Unifica el papel del color, la jerarquía de los blancos y el nivel de detalle. Hay lugar para un plano oscuro y otro luminoso en una misma marca. Si para emparejarlos hace falta destruir información, traslada la continuidad a los rótulos y márgenes.
+
+### Tres decisiones con archivos reales
+
+En [Manos](../gallery/miga/manos.jpg), el titular respira en la zona oscura del original. La ventana inicial de 3848 × 4810 se convierte en una de 1970 × 1800 al mismo ancho de salida. La mano casi duplica su tamaño aparente. La flecha termina junto al hilo y el reto ocurre en el texto de abajo. Un recorte de silueta se habría llevado las partículas que explican el gesto.
+
+En [Higo](../gallery/miga/higo.jpg), una toma cenital permite pasar del conjunto a una sola tostada. El cuadro de 1400 × 1400 se presenta a 766 × 766. Verifica cuatro esquinas y un centro antes de rotular. «Cuatro esquinas con higo» habla de ubicaciones. No lo conviertas en un recuento de todos los trozos. El último dibujo explica estratos y no pretende ser una receta ni una ficha de ingredientes.
+
+En [Media](../gallery/miga/media.jpg), el recorte de 2160 × 1920 muestra la textura interior a media escala. La foto por sí sola no certifica cantidad o peso. La oferta está en el texto y la comparación de opciones conserva el contorno exterior. Los tres estudios usan fotos de archivo para una marca inventada. Una panadería real necesita su propio producto para formular afirmaciones sobre él.

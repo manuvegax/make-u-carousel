@@ -1,4 +1,4 @@
 interface:
   display_name: "Make U Carousel"
   short_description: "Diseña posts y carruseles editables con ArtCraft"
-  default_prompt: "Usa $make-u-carousel para crear mi carrusel en ArtCraft. Haz que la segunda lámina demuestre lo que promete la primera y revisa los originales y las exportaciones."
+  default_prompt: "Usa $make-u-carousel para crear mi carrusel en ArtCraft. Conserva los rasgos de mi marca, da a la segunda página una prueba propia y revisa las exportaciones junto a las piezas anteriores disponibles."

@@ -51,3 +51,35 @@ Abre el [retrato de consulta](../gallery/edicion/salud.jpg) y el [intérprete](.
 - En el **diálogo**, conserva oído, puente de las gafas, mandíbula y nacimiento del pelo. Cambia solo los rasgos que se mueven con la intención. La expresión de duda al mirar la hoja cambia al pedir un ejemplo. Comprueba que la pupila sigue el foco, que la parte lejana de la montura sale detrás de la nariz y que la cola del globo apunta a quien habla.
 
 **Prueba de desmontaje.** Apaga el objeto. Debe quedar una postura explicable. Apaga los dedos delanteros y verifica que el objeto tiene continuidad. Enciende todo y revisa codo, muñeca, apoyos y cantidad de dedos visibles a tamaño final y ampliado. Si la mano se confunde con otra, corrige primero la silueta. Si el tamaño dificulta contar los dedos pero el gesto ya es claro, no llenes la ilustración de líneas anatómicas.
+
+## Personaje recurrente en varias distancias
+
+En [El turno de Vera](../gallery/miga/turno.jpg) el rostro desaparece de la segunda página. La historia debe sostenerse con dos mangas, un agarre y la misma hogaza. En la tercera desaparece la hogaza y basta la cara para reconocer a Vera. Para conseguirlo construye el personaje por acciones y vistas.
+
+### Ficha de construcción
+
+- Elige una unidad local que aguante un cambio de encuadre, por ejemplo la distancia entre oreja y arranque de la nariz en la vista maestra. Guarda las coordenadas de coronilla, ceja, pómulo, barbilla, cuello y hombros respecto de esa vista. Conserva también la relación entre talla de la prenda y mano. Comprueba que la prenda siga al cuerpo al girar.
+- Describe tres rasgos de tipos distintos. En Vera son el arco continuo de frente y nariz, el volumen del moño bajo el pañuelo y la asociación de pecas con pendiente. El color ayuda. La silueta necesita funcionar primero. Si el personaje corresponde a una persona real, conserva sus rasgos consentidos y evita exageraciones que cambien cómo se la representa.
+- Registra derecha e izquierda propias. Una raya en el pelo, un pendiente en una sola oreja, una cicatriz o la mano dominante se pueden invertir al reflejar el dibujo. Si necesitas cambiar la dirección de lectura, redibuja la vista y restaura la lateralidad.
+- Construye una vista nueva al pasar de perfil a tres cuartos. Dibuja la línea media que rodea el cráneo. Mueve el puente de la nariz respecto de la mejilla lejana, recupera el segundo ojo solo en la medida visible y deja que el pómulo oculte parte de la comisura. Comprueba mandíbula, implantación de oreja y eje del esternón en conjunto. El estrechamiento horizontal de la vista antigua aplana los volúmenes.
+- Registra qué puede actuar. Estado de párpados, tensión de ceja, elevación del mentón, comisura, hombros y posición de manos. Cambia el mínimo necesario para el relato. En Vera se mantiene el perfil y se cierra el ojo cuando por fin llega el desayuno.
+
+### Cómo probar contacto y peso
+
+| Acción | Apoyo y fuerza | Capas y huecos que deben leerse | Señal de que hay que redibujar |
+|---|---|---|---|
+| Llevar una hogaza | Una palma recibe peso bajo la base, la otra estabiliza lateralmente | Brazo lejano, apoyo oculto, pan, dedos de delante, puño de tela | El borde del pan corta la mano entera o el peso descansa solo en la punta de un dedo |
+| Sujetar una taza | Asa entre dedos, pulgar controla el giro y muñeca responde al peso | Hueco del asa, segmento de dedo que cruza, borde delantero | Todos los dedos se ven completos a través del material opaco |
+| Entregar una tarjeta | Quien entrega pinza un extremo y deja el otro libre | Distingue las dos mangas y la esquina que recibe la segunda mano | Ambas manos parecen de la misma persona o tapan el único dato |
+| Empujar una puerta | Palma apoya de plano o se cierra en el tirador. El torso anticipa el movimiento | Conserva contacto, bisagra y espacio de recorrido | Codo, antebrazo y tirador no pueden conectar en profundidad |
+| Firmar o dibujar | Índice y pulgar guían, dedo medio sostiene, borde de la mano descansa | Sitúa punta, trazo y sombra de contacto antes de dibujar la manga | El trazo termina lejos de la punta o la muñeca está invertida |
+
+Monta primero una maqueta con palma en cuña, dedo pulgar independiente y dedos agrupados según función. Traza la línea desde hombro a codo, muñeca, nudillos y contacto incluso cuando sale de la mesa. En escorzo decide qué falange tapa a cuál. Distingue el pliegue de la palma de una separación entre dedos. En un plano cercano añade articulaciones y presiones donde cambie la silueta. Evita decorar una mano imposible con uñas y brillos.
+
+### Ensayo en tres pasadas
+
+1. **Contorno y vacío.** Oculta facciones y texto en una copia. Comprueba el apoyo, el codo que entra desde fuera del plano y la cuña de aire entre cara y objeto. Si dos bordes solo se besan en un punto, crea una separación clara o un solape con intención.
+2. **Apagado de capas.** Oculta el objeto sostenido. Deben aparecer las partes que continúan detrás y el volumen libre donde encaja. Vuelve a encenderlo y oculta los dedos delanteros. La trayectoria de cada mano tiene que seguir explicándose. Corrige en el grupo local compartido y revisa todas las vistas que lo instancian.
+3. **Rostro sin pie.** Reduce a la escala real de lectura. Alterna principio y cierre. Identifica qué rasgo permanece y cuál cambia, sin apoyo del texto. Si no se entiende la emoción mueve un párpado, una ceja o la relación de cabeza y hombro antes de añadir símbolos. Si hay un salto temporal largo, muestra su causa en el guion.
+
+En el código completo del estudio, `studio/miga/turno.py` separa perfil, hogaza y agarre. Se amplía el conjunto que sujeta el pan de 1,10 a 1,265 y se desplaza el origen. El pan conserva escala relativa a la mano. Al cerrar, el retrato usa el mismo perfil en otro estado. Estos cambios prueban continuidad de distancia y expresión. Una rotación real exige una vista adicional.

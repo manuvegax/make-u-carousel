@@ -1,6 +1,6 @@
 ---
 name: reverse-post
-description: "Ingeniería inversa de un post, portada, captura, PDF o carrusel de referencia y de su guion. Se activa con «me gusta este post», «desarma esta referencia», «por qué funcionó», «haz algo con esta lógica» o un enlace que se quiera adaptar. Incluye Stories, composición y jerarquía tipográfica. Entrega un análisis o conecta con make-u-carousel para producir una obra propia. No se ocupa de interfaces web ni de reconstruir videos."
+description: "Ingeniería inversa de un post, portada, captura, PDF o carrusel de referencia y de su guion. Se activa con «me gusta este post», «desarma esta referencia», «por qué funcionó», «haz algo con esta lógica» o un enlace que se quiera adaptar. Incluye identidad entre campañas, ilustración, fotografía, Stories, composición y jerarquía tipográfica. Entrega un análisis o conecta con make-u-carousel para producir una obra propia. No se ocupa de interfaces web ni de reconstruir videos."
 ---
 
 # Reverse Post
@@ -17,6 +17,8 @@ Al adaptar, separa el efecto visual de su medio. Describe qué información desa
 - Si solo hay un enlace inaccesible, pide capturas o el archivo necesario y da un esquema provisional. Si hay texto extraído pero faltan las imágenes limita el diagnóstico a escritura. Nunca completes detalles visuales con una plantilla imaginaria.
 
 Para referencias con texto, comparaciones de diseño o cambios de formato aplica [composición y jerarquía en la referencia](references/componer.md). Identifica los anclajes, la región que protege el diseño y la palabra que recibe énfasis. Distingue lo medible de la apariencia de peso o espaciado. Si se traslada a Story anticipa la interfaz y las interacciones.
+
+Si hay varias publicaciones de una marca, se quiere inferir identidad o evitar clones, aplica [lectura de una familia de publicaciones](references/serie.md). Busca una excepción antes de declarar una constante. Distingue las adaptaciones de una misma obra, la sección recurrente y las campañas independientes. Comprueba por separado qué demuestran el gesto, el encuadre y las letras.
 
 ## 2. Dos lecturas independientes
 
