@@ -11,6 +11,8 @@ Para un post o carrusel de referencia aplica primero reverse-post si está dispo
 
 ## 1. Interpreta sin rellenar huecos con ficción
 
+Para un encargo de diseño visual, pide incluir el contenido de la Carta de Dirección de Arte de [carousel-art-direction](https://github.com/manuvegax/make-u-carousel/blob/main/skills/carousel-art-direction/SKILL.md). Si el agente receptor carece de skills, incorpora en el propio prompt las decisiones de portada, jerarquía, color, capas, activos, secuencia, pruebas y bloqueos.
+
 Identifica modo (crear, mejorar, auditar, animar, comparar), agente, público, marca, mensaje, acción, formato, recursos y aprobaciones. Separa datos reales, propuestas y lo que debe inspeccionar el receptor. Si se adjuntará en destino, pide inspección antes de diagnosticar. Conserva literalmente lo intocable. Una contradicción decisiva merece una pregunta breve. Si el resto es reversible elige una hipótesis y declárala dentro del prompt. No añadas cuestionarios ni casillas sin completar.
 
 Para encargos de diseño consulta [criterios de dirección](references/direccion.md). Si tienes Make U Carousel disponible, consulta además las secciones pertinentes de sus guías de tipo, composición, capas, movimiento o difusión. Redacta instrucciones comprensibles por sí mismas aunque el receptor no tenga ninguna skill instalada. Para una corrección revisa los [ejemplos y pruebas](references/pruebas.md).

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Carousel Art Direction"
+  short_description: "Define portada, jerarquía y capas en una carta visual"
+  default_prompt: "Usa $carousel-art-direction para convertir mi encargo aprobado en una Carta de Dirección de Arte con portada, secuencia y capas."

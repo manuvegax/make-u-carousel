@@ -1,12 +1,27 @@
-# Make U Carousel
+# Make U Carousel v3
 
-Tres skills en español para analizar referencias, escribir el encargo y producir una publicación editable en ArtCraft. Sin maquetación web. No publican en redes.
+Cuatro skills en español para analizar referencias, redactar el encargo, dirigir el arte y producir una publicación editable en ArtCraft. Sin maquetación web. No publican en redes.
 
 | Skill | Cuándo usarla |
 |---|---|
 | [Carousel Prompt](skills/carousel-prompt/SKILL.md) | Preparar un prompt autónomo para otro agente, adaptar instrucciones o corregir un encargo fallido |
+| [Carousel Art Direction](skills/carousel-art-direction/SKILL.md) | Convertir un encargo aprobado en una Carta de Dirección de Arte con portada, jerarquía, capas y límites de activos |
 | [Make U Carousel](skills/make-u-carousel/SKILL.md) | Diseñar, mejorar, comparar o revisar un carrusel, un post único o páginas animadas |
 | [Reverse Post](skills/reverse-post/SKILL.md) | Desarmar un post, imagen o carrusel página a página y trasladar el mecanismo a otra marca |
+
+## Arquitectura de la suite
+
+Usa solo los módulos que requiera el encargo. **reverse-post** analiza la referencia y **carousel-prompt** redacta instrucciones autónomas. Con el encargo aprobado, **carousel-art-direction** fija las decisiones visuales en una [carta de una página](skills/carousel-art-direction/references/carta-de-direccion.md). **make-u-carousel** coordina el trabajo y produce los originales editables en ArtCraft. Si falta la skill de dirección, utiliza sus propias guías.
+
+**Fase 2 recomendada, aún sin implementar.** Se propone **carousel-evidence** para medir referencias y detectar outliers respecto al historial de cada creador, y **carousel-qa** para auditar de forma independiente los originales y las exportaciones finales frente a la carta.
+
+### Dirección de arte antes de producir
+
+> $carousel-art-direction Con el guion aprobado, elige una portada, protege el detalle que demuestra la idea y define tipografía, luz y capas. Indica qué se comprobará a 360 px y qué impide pasar a producción.
+
+La [guía de sistemas y capas](skills/carousel-art-direction/references/sistemas-y-capas.md) distingue criterios de lectura e hipótesis de diseño. Consulta los [límites de la muestra](skills/carousel-art-direction/references/evidencia.md) antes de interpretar las medidas.
+
+Para varias publicaciones de la misma marca, consulta [identidad de serie](skills/make-u-carousel/references/identidad.md) y el [estudio MIGA](studio/miga/LECTURA.md). El repositorio incluye el código, las fotos acreditadas y las [portadas sin firma](skills/make-u-carousel/gallery/miga/portadas-sin-firma.jpg). Las referencias al paquete de trabajo en el estudio describen su estructura local.
 
 ## Edición 2.3 · Doce nichos y cuatro formatos
 

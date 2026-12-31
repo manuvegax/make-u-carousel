@@ -17,6 +17,8 @@ Antes de escoger técnica lee [dirección con recursos reales](references/recurs
 
 ## Dirección desde la evidencia
 
+Para dirigir el arte de una pieza nueva, usa [carousel-art-direction](https://github.com/manuvegax/make-u-carousel/blob/main/skills/carousel-art-direction/SKILL.md) si está instalada. Aplica su Carta de Dirección de Arte y respeta los bloqueos antes de producir. Si no está instalada, sigue las guías de [composición](references/composicion.md), [tipografía](references/tipo.md) y [criterio](references/criterio.md).
+
 Para una referencia concreta lee la skill hermana reverse-post si está disponible y examina las láminas completas antes de decidir el diseño. Usa [transferencia entre nichos](references/transferencia.md) para elegir el mecanismo que explica el tema. Para explorar ideas usa python scripts/gallery.py "tema" --full. El [catálogo](gallery/catalog.json) aporta borradores, no plantillas. El repositorio completo incluye estudios reproducibles en studio/edicion, studio/atlas, studio/editorial.py y studio/design.py. No los renderices automáticamente para un encargo nuevo.
 
 Antes de extender la portada compara en conjunto portada, primera prueba, cambio de ritmo y desenlace. Si solo cambian palabras, colores o símbolos entre proyectos, replantea la relación entre contenido y soporte. No insertes un titular, un icono y una bajada siempre en las mismas posiciones. Si la repetición permite comparar y la información avanza, consérvala. En rediseños protege también lo que el original resolvía mejor.

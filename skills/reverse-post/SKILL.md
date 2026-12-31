@@ -38,4 +38,6 @@ Haz dos contraensayos breves. Suprime o permuta una página y determina qué se 
 
 ## 4. Salida que pueda usar otro agente
 
+Si se pide una adaptación visual, pasa el mapa y la prueba observada a [carousel-art-direction](https://github.com/manuvegax/make-u-carousel/blob/main/skills/carousel-art-direction/SKILL.md) para solicitar la Carta de Dirección de Arte del encargo aprobado. Si ya existe, señala qué mecanismos de la referencia encajan en ella.
+
 Para una revisión breve da el hallazgo más importante, dónde se aprecia y qué cambiar. En un encargo completo entrega cobertura, mapa por página, reglas de forma y guion, riesgos, diseño nuevo y prueba. Cita enlaces consultados cuando proceda sin republicar los materiales. Si el usuario quiere crear, transmite el mapa a Make U Carousel, conserva sus requisitos y continúa con la ejecución. No traslades a la pieza nueva nombres, marcas, fotografías, cifras, relatos personales o citas ajenas sin autorización y contexto.
